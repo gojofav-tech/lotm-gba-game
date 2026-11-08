@@ -5,8 +5,9 @@
 - [x] Initialise Git and make the first commit
 - [x] Create the folder structure
 - [x] Write the four planning documents
-- [ ] Apply display and pixel-art Project Settings
-- [ ] Commit the settings and documents
+- [x] Apply display and pixel-art Project Settings
+- [x] Commit the documents
+- [ ] Commit the display settings
 - [ ] (Optional) Create a GitHub account and push a backup
 
 ## Next (Phase 1 — player controller)
