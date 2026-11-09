@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://b4v047081veao"]
+
+[ext_resource type="PackedScene" uid="uid://co8vv4d2x684r" path="res://scenes/player/player.tscn" id="1_4qc02"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wypus"]
+size = Vector2(240, 8)
+
+[node name="TestMap" type="Node2D" unique_id=27382783]
+
+[node name="Player" parent="." unique_id=1715829934 instance=ExtResource("1_4qc02")]
+position = Vector2(120, 80)
+
+[node name="WallTop" type="StaticBody2D" parent="." unique_id=787570669]
+position = Vector2(120, 4)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WallTop" unique_id=590124264]
+shape = SubResource("RectangleShape2D_wypus")
+
+[node name="ColorRect" type="ColorRect" parent="WallTop" unique_id=658990321]
+offset_left = -120.0
+offset_top = -4.0
+offset_right = 120.0
+offset_bottom = 4.0
+color = Color(0.8992383, 0.19833073, 0.22160968, 1)
+
+[node name="WallBottom" type="StaticBody2D" parent="." unique_id=1009489080]
+position = Vector2(120, 156)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WallBottom" unique_id=975703091]
+shape = SubResource("RectangleShape2D_wypus")
+
+[node name="ColorRect" type="ColorRect" parent="WallBottom" unique_id=1277425374]
+offset_left = -120.0
+offset_top = -4.0
+offset_right = 120.0
+offset_bottom = 4.0
+color = Color(0.8992383, 0.19833073, 0.22160968, 1)
