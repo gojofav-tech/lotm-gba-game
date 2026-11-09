@@ -33,3 +33,6 @@ tile_set = SubResource("TileSet_nfg6w")
 
 [node name="Player" parent="." unique_id=1715829934 instance=ExtResource("2_dwdjc")]
 position = Vector2(98, 150)
+
+[node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=1972297650]
+color = Color(0.47843137, 0.5254902, 0.72156864, 0.9882353)
