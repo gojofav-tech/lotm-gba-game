@@ -1,60 +1,44 @@
 # GAME DESIGN — Merlin Hermes RPG
 
-*Last updated: 8 Nov 2026. This is a living document. Update it whenever a design decision changes.*
+*Living document. Last updated 2026-11-11.*
 
-## 1. One-line pitch
+## 1. Pitch
+A GBA-style, top-down pixel-art RPG for Android, inspired by the mystery and supernatural atmosphere of *Lord of the Mysteries* (LOTM), with real-time combat.
 
-A GBA-style, top-down pixel-art RPG for Android, inspired by the mystery and supernatural atmosphere of *Lord of the Mysteries* (LOTM), with real-time combat instead of turn-based battles.
+## 2. Pillars
+1. Atmosphere first: mystery, dread, wonder, in small detailed places.
+2. Explore and talk: towns, interiors, NPCs, secrets.
+3. Real-time supernatural abilities with cooldowns, not menu battles.
+4. Finish small things: one playable section beats one giant plan.
 
-## 2. Core pillars
-
-1. **Atmosphere first:** mystery, dread and wonder, in a small detailed world.
-2. **Explore and talk:** towns, enterable buildings, NPCs, secrets.
-3. **Real-time supernatural abilities:** abilities with cooldowns, not menu-based battles.
-4. **Finish small things:** one playable section beats one giant plan.
-
-## 3. Target platform and screen
-
-- **Primary platform:** Android phones. Development happens on a laptop.
-- **Orientation:** landscape.
-- **Base resolution:** 240×160 (3:2, the GBA's own size), scaled up with crisp pixels.
-- **Black bars** on wide phones are intentional. On-screen controls can sit in them (Phase 8).
-- **Tile size:** 16×16.
-- **Movement:** smooth four-directional (not tile-by-tile grid), because it suits real-time combat.
+## 3. Platform and screen
+- Android phones, landscape. Developed on a laptop.
+- 240x160 base resolution (3:2), scaled with crisp pixels. Black bars on wide phones are intentional; on-screen controls can sit there (Phase 8).
+- 16x16 tiles. Smooth four-directional movement.
 
 ## 4. Story scope
+- Destination: the main story of Volume 1 (Clown), chapters 1 to 213. Main beats only, not everything the protagonist does.
+- Near term: prototype, then a vertical slice (one complete mini-chapter at full quality), then the rest by repeating proven systems with new content.
+- Story beats are data entries of a few reusable types: conversation, investigation, divination puzzle, fight, Tarot gathering.
+- The owner is re-reading or summarising Volume 1 and will write notes per scene: where, who, what the player does, items, danger/corruption, the iconic moment, the mood. Those become data files.
 
-- **Long-term destination:** a full game covering Volume 1 (Clown) of LOTM, plus original side-story content where it makes the game more fun.
-- **Near-term target:** a small prototype, then a **vertical slice**: one complete mini-chapter of Volume 1 at full quality.
-- Volume 1 is built by repeating proven systems with new content, not by building everything at once.
+## 5. Signature features (backlog unless noted)
+- **Corruption:** hidden locations and easter eggs where the protagonist is slowly corrupted, because he is weak in Volume 1. A visible meter with effects (colour shift, flickering NPCs, unreliable controls) and a way to recover.
+- **Digestion meter** for the current potion sequence and an **acting counter**. Acting fills through story and in-character choices, not grinding. A full meter triggers a ritual or advancement scene.
+- **Sealed artifacts and Beyonder items** from Volume 1, each with a lore card, a distinctive effect and a cost. Grades 0 to 3 follow the novel's convention. Stored as data entries (code, name, grade, effect, cost, where it appears).
+- **Tarot Club (gray fog) hub:** conversation with members, **trade** of items, **commissions** (give a member a mission; results arrive after in-game time), and buying or selling information. Needs dialogue (Phase 3), quests (Phase 4) and inventory (Phase 5) first.
+- Optional original side content, if it makes the game more fun.
 
-## 5. Prototype scope (what we are building first)
+## 6. Combat (undecided, decision pending)
+1. Cooldown action-lite: simple, phone-friendly, but plain.
+2. **Prepare and outwit (leading option):** short tense fights; read the enemy with divination and spirit vision, set tricks and tools, dodge or escape. Weak protagonist power fantasy; fits touch controls (one joystick, two or three buttons).
+3. Hybrid: mostly option 2, with occasional artifact-powered set pieces.
 
-- One small top-down area.
-- A controllable player with collision and a following camera.
-- At least one NPC with interaction and a dialogue box.
-- One small objective or quest.
-- One simple real-time ability.
-- One basic encounter.
-- Save/load, if practical.
+## 7. Prototype scope
+One small area, a controllable player with collision and camera, an NPC with dialogue, a small objective, one real-time ability, one basic encounter, save/load if practical.
 
-## 6. Systems overview (long-term, not all in the prototype)
-
-Movement, exploration, NPCs and dialogue with choices, quests, inventory and items, character attributes, supernatural abilities, real-time enemies, cooldowns, progression, save/load.
-
-## 7. Open design discussions (backlog, not yet decided)
-
-These are ideas to discuss **after** the player controller works.
-
-- **Combat style:** how real-time fights feel (dodging, aiming, range, melee).
-- **Powers and progression:** how Beyonder-style abilities and advancement work in game terms.
-- **Sealed artifacts:** how they appear in play (risk and reward, special effects).
-- **Beyonder items:** what they do and how they are found.
-- **Side-story content:** original additions to the Volume 1 storyline.
-
-## 8. Intellectual property and release
-
-- The current build is a **private fan-game learning project**.
-- LOTM's characters, names, story, setting and artwork are protected. A disclaimer does not make an unlicensed public release safe.
-- **Before any public or Google Play release:** obtain permission, or replace everything protected with original characters, names, locations, lore and art.
-- **Design rule:** keep LOTM-specific content (names, dialogue text, art) in `data/` and `assets/`, separate from the game's systems in `scripts/`. That keeps replacement easy.
+## 8. Release and IP
+- Currently a private fan-game learning project.
+- The owner intends to try a Google Play release and, if rejected, publish it as a free fan game elsewhere. Their decision. They will not use the official title; a game name will be chosen when the game is finished.
+- Practical notes: character names and in-world terms are protected as well as the title; repeated rejections can affect a developer account.
+- Design rule that stays: LOTM-specific content (names, text, art) lives in `data/` and `assets/`, separate from systems in `scripts/`, so it can be swapped.
