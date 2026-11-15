@@ -16,7 +16,7 @@ tile_map_data = PackedByteArray("AAD0/wUAAAADAAAAAAD0/wYAAAADAAAAAAD0/wcAAAADAAA
 tile_set = ExtResource("2_qveo5")
 
 [node name="Player" parent="." unique_id=1715829934 instance=ExtResource("3_oxh25")]
-position = Vector2(39, 23)
+position = Vector2(76, 31)
 
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=1972297650]
 color = Color(0.47843137, 0.5254902, 0.72156864, 0.9882353)

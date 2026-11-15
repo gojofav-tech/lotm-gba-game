@@ -1,0 +1,5 @@
+[gd_scene format=3]
+
+[node name="root" type="CanvasLayer" unique_id=63194267]
+
+[node name="Joystick" type="VirtualJoystick" parent="." unique_id=1970167164]
