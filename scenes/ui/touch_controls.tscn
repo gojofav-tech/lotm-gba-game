@@ -1,5 +1,17 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://4qj1h6yjyvww"]
 
-[node name="root" type="CanvasLayer" unique_id=63194267]
+[node name="TouchControls" type="CanvasLayer" unique_id=63194267]
+layer = 100
 
 [node name="Joystick" type="VirtualJoystick" parent="." unique_id=1970167164]
+offset_left = 6.0
+offset_top = 98.0
+offset_right = 62.0
+offset_bottom = 154.0
+joystick_size = 40.0
+tip_size = 18.0
+deadzone_ratio = 0.2
+action_left = &"move_left"
+action_right = &"move_right"
+action_up = &"move_up"
+action_down = &"move_down"
