@@ -1,13 +1,16 @@
 [gd_scene format=3 uid="uid://4qj1h6yjyvww"]
 
+[ext_resource type="Script" uid="uid://bku05wnela36q" path="res://scripts/touch_ui.gd" id="1_tqecv"]
+
 [node name="TouchControls" type="CanvasLayer" unique_id=63194267]
 layer = 100
+script = ExtResource("1_tqecv")
 
 [node name="Joystick" type="VirtualJoystick" parent="." unique_id=1970167164]
-offset_left = 6.0
-offset_top = 98.0
-offset_right = 62.0
-offset_bottom = 154.0
+offset_left = 8.0
+offset_top = 152.0
+offset_right = 64.0
+offset_bottom = 208.0
 joystick_size = 40.0
 tip_size = 18.0
 deadzone_ratio = 0.2
