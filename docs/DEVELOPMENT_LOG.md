@@ -51,3 +51,30 @@ A diary of what we did, what broke, and what we learned. Newest entries at the b
 
 **Next**
 - Phase 2: tilemaps, town, buildings, map transitions.
+
+---
+
+## 2026-11-13 to 2026-11-16 — Phase 2 and the first Android build
+
+**Done**
+- Town map: TileMapLayer with a placeholder tileset (physics layer: water, stone wall, roof, tree solid). CanvasModulate gives a night tint.
+- House interior scene (15x10 tiles), SpawnPoint marker and ExitDoor Area2D. TileSet saved as a shared .tres file.
+- Door system: `SceneChanger` autoload (`scene_changer.gd`), `door.gd` (Area2D with exported target scene and spawn name, armed after 0.4 s), `map.gd` (places the player at the named spawn marker).
+- Android: export templates installed, Android SDK and JDK 17 configured, export preset made, game installed and run on a real phone over USB.
+- Touch UI: VirtualJoystick node plus TouchScreenButtons (A, B, X, Y, L1, L2, R1, R2) in a CanvasLayer autoload (`touch_controls.tscn`, `touch_ui.gd`). Stretch changed to `canvas_items` with aspect `expand`; black panels cover the side bars, controls sit on them and render at full resolution.
+
+**Problems and fixes**
+- Collision painted on the wrong tiles: a tile shape must be created first (Reset to Default Tile Shape), then stamped; right-click clears.
+- Position typed into the wrong node (Ground instead of SpawnPoint): check which node is selected before typing values.
+- Duplicate marker (HouseDoorSpawn2) and spawn inside the door zone caused a bounce loop: delete extras, place spawn one tile away, and arm doors after a delay.
+- Android install blocked (INSTALL_FAILED_USER_RESTRICTED): phone setting; allow install via USB.
+- Phone launched the test map: main scene was set to test_map; changed to the town.
+- Controls looked blurry: they were drawn on the 240x160 canvas and scaled up; fixed by rendering UI at full resolution.
+
+**Learned**
+- Export templates must match the exact Godot version and include the Android files.
+- UI drawn in a pixel viewport gets scaled with it; use canvas_items stretch for crisp controls.
+- TouchScreenButton supports multi-touch; ordinary Buttons do not.
+
+**Next**
+- Camera limits, then Phase 3 (dialogue) and Klein's awakening scene.

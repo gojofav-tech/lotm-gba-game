@@ -1,58 +1,33 @@
 # TECHNICAL ARCHITECTURE
 
-*Keep this simple. Only record decisions we have actually made.*
-
 ## Stack
+Godot 4.7.2 stable, GDScript, 2D top-down. Android first (landscape), developed on a Windows laptop. Git for version control. Godot path: `C:\Godot\Godot.exe`.
 
-| Item | Choice |
-|---|---|
-| Engine | Godot 4.7.x |
-| Language | GDScript |
-| Game type | 2D, top-down |
-| Primary platform | Android (landscape) |
-| Dev machine | Windows laptop |
-| Version control | Git (optional GitHub backup later) |
-
-## Display settings (Project → Project Settings, Advanced on)
-
+## Display (Project Settings, Advanced on)
 | Setting | Value | Why |
 |---|---|---|
-| Display → Window → Viewport Width / Height | 240 / 160 | GBA-style base resolution |
-| Display → Window → Window Width / Height Override | 960 / 640 | 4× window for laptop testing only |
-| Display → Window → Stretch → Mode | `viewport` | Renders at 240×160, then enlarges, so pixels stay crisp |
-| Display → Window → Stretch → Aspect | `keep` | Preserves 3:2, uses black bars on wide phones |
-| Display → Window → Handheld → Orientation | Landscape | Android holds the game sideways |
-| Rendering → Textures → Default Texture Filter | `Nearest` | Prevents blurry pixel art |
-| Rendering → Renderer | Compatibility | Safest and most widely supported on Android |
+| Viewport Width / Height | 240 / 160 | GBA-style base resolution |
+| Window override | 1280 / 576 | Laptop test window, shaped like the phone |
+| Stretch Mode | `canvas_items` | UI renders at full resolution (crisp) |
+| Stretch Aspect | `expand` | Fills the phone screen; side bars are covered by UI panels |
+| Handheld Orientation | Landscape | Android |
+| Default Texture Filter | `Nearest` | Pixel art stays sharp |
+| Renderer (+ mobile override) | `gl_compatibility` | Safest on Android |
+| Snap 2D transforms/vertices to pixel | on | Reduces tile seams at fractional scale |
 
-*Menu names may differ slightly in 4.7. Fix this table if they do.*
+## Folders
+`assets/` (`audio`, `sprites` incl. `ui`, `tilesets`), `data/`, `docs/`, `scenes/` (`maps`, `player`, `ui`), `scripts/`.
 
-## Folder structure
-
-```
-res://
-├── assets/
-│   ├── audio/
-│   ├── sprites/
-│   └── tilesets/
-├── data/        (dialogue, quests, items: swappable content)
-├── docs/        (these planning documents)
-├── scenes/
-│   ├── maps/
-│   ├── player/
-│   └── ui/
-└── scripts/
-```
+## Systems built
+- **Player:** `scenes/player/player.tscn` + `scripts/player.gd` (CharacterBody2D, speed 60, reads move actions, Camera2D child).
+- **Maps:** TileMapLayer `Ground` with a shared TileSet (`assets/tilesets/*.tres`, physics layer for solid tiles). `town.tscn`, `house_interior.tscn`, `test_map.tscn`. Main scene: the town.
+- **Transitions:** autoload `SceneChanger.go_to(scene, spawn)`; `door.gd` on Area2D doors; `map.gd` places the player at the named Marker2D.
+- **Touch UI:** autoload scene `touch_controls.tscn` (CanvasLayer) with a VirtualJoystick and TouchScreenButtons, built by `touch_ui.gd`; black side panels sized from the viewport.
+- **Input actions:** `move_left/right/up/down`; `btn_a/b/x/y`; `btn_l1/l2/r1/r2`.
 
 ## Conventions
-
-- Folder and file names: lowercase with underscores, no spaces (`player_controller.gd`).
-- Scene and script names match (`player.tscn` and `player.gd`).
-- GDScript: `snake_case` for variables and functions, `PascalCase` for node names.
-- **Content vs. systems:** LOTM-specific names, text and art live in `data/` and `assets/`. Systems live in `scripts/` and never hard-code story content. This keeps an IP swap easy.
-- Input: define actions (`move_left`, `move_right`, `move_up`, `move_down`, `interact`) in Input Map, never raw keys in code. Keyboard and touch controls then both feed the same actions.
-- Commit after each stable milestone, with a clear message.
-
-## Systems built so far
-
-None yet. Next up: the player controller (Phase 1).
+- Lowercase_with_underscores file names; scene and script names match.
+- Code uses input actions, never raw keys.
+- LOTM-specific content lives in `data/` and `assets/`, systems in `scripts/`.
+- Commit after each working step with a clear message.
+- Do not scale collision bodies to resize them; resize shapes. Move files inside Godot's FileSystem panel. Add children by right-clicking the parent.
