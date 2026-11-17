@@ -1,23 +1,26 @@
-# CHARACTERS
+# Character art
 
-## Player — Zhou Mingrui / Klein (placeholder design)
+## Zhou Mingrui — compact overworld draft, 2026-11-17
 
-**Role:** the playable protagonist. File names are generic (`player_sheet.png`) so the character can be swapped later.
+The owner supplied a character reference and a classic handheld RPG screenshot. The target is a small top-down overworld character, not a tall portrait. This is generated draft art prepared for testing, not final hand-authored pixel art.
 
-**Silhouette:** chibi proportions (big head, small body), 16x24 px, slightly taller than a 16x16 tile. Messy dark hair with one upright tuft (ahoge) at the top.
+- Messy dark hair, gray glasses, orange-brown overshirt, white T-shirt, dark trousers and white shoe tips.
+- No backpack or badge. Reference-sheet biographical text is not treated as canon.
+- `assets/sprites/player_sheet.png`: transparent 48×96 PNG, 3 columns × 4 rows, each frame 16×24.
+- Rows: down, left, right, up. Columns: idle, step 1, step 2.
+- `docs/player_idle_down.png`: 16×24 front idle.
+- `docs/zhou_mingrui_design_sheet.png`: 8× nearest-neighbor preview; not an in-game texture.
 
-**Identifying details (from the reference art):**
-1. Dark brown messy hair with a swept fringe and an upright tuft.
-2. Thin silver round glasses, drawn as a 3x3 lens with an amber eye in the middle.
-3. Orange plaid flannel jacket over a white shirt.
-4. ID badge on a blue lanyard.
-5. Grey backpack (visible straps in front, full pack from behind and the side).
-6. Dark trousers and black shoes.
+## Godot setup
 
-**Palette:** hair #34261c / #584434, skin #f4d4b6 / #d6a480, glasses #c6cbd4, eyes #a66224, jacket #ce7026 / #84421a / #f0aa54, shirt #f0f0f4, badge #deeaf6, lanyard #3e70b2, pack #8c8c86 / #605f5c, trousers #2e2e40, shoes #181818, outline #1b1410.
+Player Sprite2D uses H Frames 3, V Frames 4, scale (1,1), position (0,-6). The existing 12×12 collision shape and movement script are unchanged. Feet share a baseline. The animation uses columns 0,1,0,2 at 0.15 seconds per step.
 
-**Sheet layout (`assets/sprites/player_sheet.png`, 48x96):** 3 columns by 4 rows of 16x24 frames. Rows: down, left, right, up. Columns: idle, walk 1, walk 2. Right-facing frames are mirrored left-facing frames.
+## Source and preparation
 
-**Godot setup:** Sprite2D with H Frames = 3, V Frames = 4, scale 1, position (0, -6) so the feet line up with the bottom of the 12x12 collision shape. Frame index = row * 3 + column.
+Artwork used the built-in image generation tool. Prompt: use the character reference for appearance and the handheld screenshot for compact top-down proportions; produce twelve transparent sprites in down/left/right/up rows with idle and alternate steps, hard pixels, simplified glasses and plaid, and no text or scenery.
 
-**Status:** programmatic placeholder pixel art, to be redrawn by hand in Phase 7. The reference image is not shipped in the game.
+`tools/prepare_player_sheet.ps1 -SourcePath <generated PNG>` crops source cells to their opaque character, samples without smoothing into 16×24 frames and exports the sheet and previews. It mirrors the second vertical walking step to ensure alternate feet. It does not generate artwork. The original generated PNG remains outside the project; the usable sheet lives with the game.
+
+## Review still needed
+
+Inspect facing directions, frame wobble, glasses readability and night tint in the town. Confirm on Android. Tiny facial features are deliberately simplified; pixel cleanup may be needed after playtesting. The modern Zhou outfit is a temporary appearance, not a decision about Klein's story costume.

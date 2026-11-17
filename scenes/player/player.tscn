@@ -10,8 +10,7 @@ size = Vector2(12, 12)
 script = ExtResource("1_dovo2")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1053058443]
-position = Vector2(0, -10)
-scale = Vector2(0.75, 0.75)
+position = Vector2(0, -6)
 texture = ExtResource("2_dovo2")
 hframes = 3
 vframes = 4

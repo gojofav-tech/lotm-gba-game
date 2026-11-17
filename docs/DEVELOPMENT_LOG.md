@@ -78,3 +78,14 @@ A diary of what we did, what broke, and what we learned. Newest entries at the b
 
 **Next**
 - Camera limits, then Phase 3 (dialogue) and Klein's awakening scene.
+
+---
+
+## 2026-11-17 — compact player sprite draft
+
+- User committed existing work before edits. Replaced the previous player artwork with a compact generated overworld draft based on the supplied Zhou Mingrui design and handheld-game reference.
+- Prepared a transparent 48x96 sheet containing twelve 16x24 frames; updated idle and enlarged inspection previews. Added a reproducible PowerShell preparation utility.
+- Player Sprite2D now has scale (1,1) and position (0,-6). Movement, animation code and the collision shape were preserved.
+- Updated character brief, design direction, architecture and review TODO. Original artwork is recoverable from the user's preceding commit.
+- Validation: Godot 4.7.2 editor import and a 120-frame headless startup both exited successfully without errors; git diff whitespace check passed. Initial sandbox run could not access Godot user settings; approved rerun passed. Actual executable is C:/Godot/Godot.exe.exe.
+- Still required: visual walking test and Android check. Generated draft may need hand cleanup for facial readability and animation consistency; no claim of final art quality.

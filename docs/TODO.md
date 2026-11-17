@@ -8,6 +8,8 @@
 - [x] Touch UI v1: joystick + A/B/X/Y + L1/L2/R1/R2 in black side bars, crisp at full resolution
 
 ## Now
+- [x] Install compact 16x24 player sprite draft and update art setup (2026-11-17).
+- [ ] Review new sprite walking in four directions, readability under town tint, and appearance on Android before accepting the art.
 - [ ] 2e: camera limits so the view stops at the map edge (new map.gd)
 - [ ] Commit: "Full-resolution touch UI and camera limits"
 - [ ] Decide final screen look: black side bars (current) vs full widescreen

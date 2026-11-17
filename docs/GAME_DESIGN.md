@@ -12,6 +12,7 @@ A GBA-style, top-down pixel-art RPG for Android, inspired by the mystery and sup
 4. Finish small things: one playable section beats one giant plan.
 
 ## 3. Platform and screen
+- Character art direction (2026-11-17): compact top-down handheld-style overworld sprites, using 16x24 frames for the current player draft. Favor readable silhouettes and simple pixel clusters over tall illustrated characters. Zhou Mingrui's modern outfit remains a temporary appearance.
 - Android phones, landscape. Developed on a laptop.
 - 240x160 base resolution (3:2), scaled with crisp pixels. Black bars on wide phones are intentional; on-screen controls can sit there (Phase 8).
 - 16x16 tiles. Smooth four-directional movement.
