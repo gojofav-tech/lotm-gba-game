@@ -18,6 +18,7 @@ tile_set = ExtResource("2_qveo5")
 
 [node name="Player" parent="." unique_id=1715829934 instance=ExtResource("3_oxh25")]
 position = Vector2(54, 29)
+scale = Vector2(0.75, 0.75)
 
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=1972297650]
 color = Color(0.47843137, 0.5254902, 0.72156864, 0.9882353)
@@ -35,4 +36,3 @@ shape = SubResource("RectangleShape2D_wypus")
 
 [node name="Npc" parent="." unique_id=2044282208 instance=ExtResource("5_qveo5")]
 position = Vector2(92, 19)
-display_name = "Passerby"

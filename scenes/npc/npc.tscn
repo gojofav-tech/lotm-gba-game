@@ -4,6 +4,8 @@
 
 [node name="Npc" type="StaticBody2D" unique_id=2044282208]
 script = ExtResource("1_sspvn")
+display_name = "Passerby"
+dialogue_file = "res://data/dialogue/passerby.json"
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1299034231]
 
