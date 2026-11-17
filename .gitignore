@@ -2,3 +2,5 @@
 /android/
 *.keystore
 export_presets.cfg
+*.apk
+builds/

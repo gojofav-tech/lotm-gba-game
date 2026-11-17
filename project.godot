@@ -19,6 +19,7 @@ config/icon="res://icon.svg"
 
 SceneChanger="*uid://fo16qmx5mhi4"
 TouchControls="*res://scenes/ui/touch_controls.tscn"
+Dialogue="*uid://dhy0eil3rp2jw"
 
 [display]
 

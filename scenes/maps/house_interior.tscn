@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://dm2jp33jmknfj" path="res://scripts/map.gd" id="1_7d0o4"]
 [ext_resource type="PackedScene" uid="uid://co8vv4d2x684r" path="res://scenes/player/player.tscn" id="2_rshvo"]
 [ext_resource type="Script" uid="uid://4u4ffsw5oxnv" path="res://scripts/door.gd" id="3_b8jj0"]
+[ext_resource type="Script" uid="uid://byvfux82g44cy" path="res://scripts/dialogue_test.gd" id="5_b8jj0"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ujgj0"]
 size = Vector2(16, 16)
@@ -31,3 +32,6 @@ shape = SubResource("RectangleShape2D_ujgj0")
 
 [node name="Player" parent="." unique_id=1715829934 instance=ExtResource("2_rshvo")]
 position = Vector2(120, 128)
+
+[node name="DialogueTest" type="Node" parent="." unique_id=35676458]
+script = ExtResource("5_b8jj0")

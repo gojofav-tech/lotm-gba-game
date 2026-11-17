@@ -4,6 +4,7 @@
 [ext_resource type="TileSet" uid="uid://cxlnf4df7o4o8" path="res://assets/tilesets/town_tileset.tres" id="2_qveo5"]
 [ext_resource type="PackedScene" uid="uid://co8vv4d2x684r" path="res://scenes/player/player.tscn" id="3_oxh25"]
 [ext_resource type="Script" uid="uid://4u4ffsw5oxnv" path="res://scripts/door.gd" id="4_j5q7k"]
+[ext_resource type="PackedScene" uid="uid://co74wgjy5m68q" path="res://scenes/npc/npc.tscn" id="5_qveo5"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wypus"]
 
@@ -16,7 +17,7 @@ tile_map_data = PackedByteArray("AAD0/wUAAAADAAAAAAD0/wYAAAADAAAAAAD0/wcAAAADAAA
 tile_set = ExtResource("2_qveo5")
 
 [node name="Player" parent="." unique_id=1715829934 instance=ExtResource("3_oxh25")]
-position = Vector2(76, 31)
+position = Vector2(54, 29)
 
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=1972297650]
 color = Color(0.47843137, 0.5254902, 0.72156864, 0.9882353)
@@ -31,3 +32,7 @@ target_scene = "uid://d06qqn0sm0k6f"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="HouseDoor" unique_id=78263200]
 shape = SubResource("RectangleShape2D_wypus")
+
+[node name="Npc" parent="." unique_id=2044282208 instance=ExtResource("5_qveo5")]
+position = Vector2(92, 19)
+display_name = "Passerby"
