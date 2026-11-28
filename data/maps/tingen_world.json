@@ -1,0 +1,377 @@
+{
+  "pitch": [
+    516,
+    320
+  ],
+  "row_line": 250,
+  "blocks": {
+    "zouteland_street": {
+      "origin": [
+        1032,
+        93
+      ],
+      "road": 157,
+      "cell": [
+        2,
+        0
+      ],
+      "branches": [
+        [
+          333,
+          96,
+          "north",
+          "cathedral_south"
+        ]
+      ]
+    },
+    "red_moonlight_street": {
+      "origin": [
+        1548,
+        86
+      ],
+      "road": 164,
+      "cell": [
+        3,
+        0
+      ],
+      "branches": [
+        [
+          436,
+          100,
+          "north",
+          "cathedral_north"
+        ],
+        [
+          240,
+          225,
+          "south"
+        ]
+      ]
+    },
+    "howes_street": {
+      "origin": [
+        2064,
+        102
+      ],
+      "road": 148,
+      "cell": [
+        4,
+        0
+      ]
+    },
+    "circus_square": {
+      "origin": [
+        516,
+        397
+      ],
+      "road": 173,
+      "cell": [
+        1,
+        1
+      ],
+      "branches": [
+        [
+          404,
+          13,
+          "north"
+        ]
+      ]
+    },
+    "iron_cross_street": {
+      "origin": [
+        1032,
+        445
+      ],
+      "road": 125,
+      "cell": [
+        2,
+        1
+      ]
+    },
+    "municipal_square": {
+      "origin": [
+        1548,
+        350
+      ],
+      "road": 220,
+      "cell": [
+        3,
+        1
+      ],
+      "branches": [
+        [
+          423,
+          96,
+          "north"
+        ],
+        [
+          233,
+          229,
+          "south"
+        ]
+      ]
+    },
+    "east_riverfront": {
+      "origin": [
+        2064,
+        428
+      ],
+      "road": 142,
+      "cell": [
+        4,
+        1
+      ],
+      "branches": [
+        [
+          124,
+          222,
+          "south"
+        ],
+        [
+          375,
+          223,
+          "south"
+        ]
+      ]
+    },
+    "khoy_university": {
+      "origin": [
+        2580,
+        394
+      ],
+      "road": 176,
+      "cell": [
+        5,
+        1
+      ]
+    },
+    "lower_street": {
+      "origin": [
+        516,
+        726
+      ],
+      "road": 164,
+      "cell": [
+        1,
+        2
+      ]
+    },
+    "daffodil_street": {
+      "origin": [
+        1032,
+        726
+      ],
+      "road": 164,
+      "cell": [
+        2,
+        2
+      ],
+      "branches": [
+        [
+          241,
+          227,
+          "south"
+        ]
+      ]
+    },
+    "golden_indus_commercial_street": {
+      "origin": [
+        1548,
+        716
+      ],
+      "road": 174,
+      "cell": [
+        3,
+        2
+      ],
+      "branches": [
+        [
+          256,
+          110,
+          "north"
+        ]
+      ]
+    },
+    "vlad_street": {
+      "origin": [
+        2064,
+        726
+      ],
+      "road": 164,
+      "cell": [
+        4,
+        2
+      ]
+    },
+    "west_district_poorhouse": {
+      "origin": [
+        0,
+        702
+      ],
+      "road": 188,
+      "cell": [
+        0,
+        2
+      ]
+    },
+    "tussock_docks": {
+      "origin": [
+        2064,
+        1085
+      ],
+      "road": 125,
+      "cell": [
+        4,
+        3
+      ],
+      "branches": [
+        [
+          105,
+          74,
+          "north"
+        ]
+      ]
+    },
+    "dockside_underworld": {
+      "origin": [
+        1548,
+        1029
+      ],
+      "road": 181,
+      "cell": [
+        3,
+        3
+      ]
+    },
+    "cathedral_back_passage": {
+      "origin": [
+        1245,
+        -191
+      ],
+      "bounds": [
+        56,
+        0,
+        128,
+        256
+      ]
+    }
+  },
+  "survey_rows": [
+    {
+      "y": -210,
+      "lat": 0.024,
+      "west": 0.32,
+      "east": 0.82
+    },
+    {
+      "y": 250,
+      "lat": 0.16,
+      "columns": [
+        0.18,
+        0.3,
+        0.498,
+        0.623,
+        0.756,
+        0.904
+      ],
+      "latitudes": [
+        0.252,
+        0.165,
+        0.17,
+        0.164,
+        0.155,
+        0.266
+      ]
+    },
+    {
+      "y": 570,
+      "lat": 0.445,
+      "columns": [
+        0.048,
+        0.135,
+        0.331,
+        0.6,
+        0.804,
+        0.912
+      ],
+      "latitudes": [
+        0.422,
+        0.445,
+        0.362,
+        0.463,
+        0.456,
+        0.425
+      ]
+    },
+    {
+      "y": 890,
+      "lat": 0.585,
+      "columns": [
+        0.2,
+        0.248,
+        0.341,
+        0.61,
+        0.9,
+        0.946
+      ],
+      "latitudes": [
+        0.608,
+        0.569,
+        0.515,
+        0.55,
+        0.538,
+        0.53
+      ]
+    },
+    {
+      "y": 1210,
+      "lat": 0.748,
+      "columns": [
+        0.197,
+        0.26,
+        0.36,
+        0.5,
+        0.615,
+        0.76
+      ],
+      "latitudes": [
+        0.644,
+        0.69,
+        0.752,
+        0.754,
+        0.775,
+        0.712
+      ]
+    },
+    {
+      "y": 1380,
+      "lat": 0.836,
+      "west": 0.321,
+      "east": 0.706
+    }
+  ],
+  "default_street": "iron_cross_street",
+  "passage": {
+    "block": "cathedral_back_passage",
+    "links": [
+      {
+        "street": "zouteland_street",
+        "x": 333,
+        "y": 96,
+        "end_y": 256,
+        "bend": 13
+      },
+      {
+        "street": "red_moonlight_street",
+        "x": 436,
+        "y": 100,
+        "end_y": 0,
+        "bend": -18
+      }
+    ]
+  },
+  "streaming": {
+    "approach": 168,
+    "release": 248
+  }
+}

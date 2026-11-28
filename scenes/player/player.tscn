@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://co8vv4d2x684r"]
 
 [ext_resource type="Script" uid="uid://ct10u1umh83cd" path="res://scripts/player.gd" id="1_dovo2"]
-[ext_resource type="Texture2D" uid="uid://cy4fsj6ynn8pp" path="res://assets/sprites/player_sheet.png" id="2_dovo2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/klein_sleep_sheet.png" id="2_dovo2"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wypus"]
 size = Vector2(12, 12)
@@ -10,6 +10,7 @@ size = Vector2(12, 12)
 script = ExtResource("1_dovo2")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1053058443]
+texture_filter = 1
 position = Vector2(0, -6)
 texture = ExtResource("2_dovo2")
 hframes = 3

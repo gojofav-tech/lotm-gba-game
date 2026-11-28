@@ -1,0 +1,9 @@
+[gd_resource type="FontVariation" format=3 uid="uid://bd1kmni1g5xs5"]
+
+[sub_resource type="SystemFont" id="SystemFont_sans"]
+font_names = PackedStringArray("Arial", "Roboto", "Noto Sans", "Liberation Sans", "sans-serif")
+font_weight = 500
+
+[resource]
+base_font = SubResource("SystemFont_sans")
+variation_transform = Transform2D(0.86, 0, 0, 1, 0, 0)

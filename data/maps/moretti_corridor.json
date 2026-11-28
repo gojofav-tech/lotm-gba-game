@@ -1,0 +1,133 @@
+{
+  "bounds": [
+    0,
+    0,
+    480,
+    160
+  ],
+  "spawn": [
+    430,
+    116
+  ],
+  "spawns": {
+    "FromHome": [
+      430,
+      116
+    ],
+    "FromDownstairs": [
+      301,
+      100
+    ],
+    "FromWashroom": [
+      110,
+      116
+    ]
+  },
+  "follow_camera": true,
+  "examine_radius": 15,
+  "washroom_point": [
+    110,
+    99
+  ],
+  "solids": [
+    [
+      0,
+      0,
+      480,
+      89
+    ],
+    [
+      0,
+      0,
+      7,
+      160
+    ],
+    [
+      473,
+      0,
+      7,
+      160
+    ],
+    [
+      0,
+      140,
+      480,
+      20
+    ],
+    [
+      277,
+      130,
+      48,
+      30
+    ],
+    [
+      277,
+      107,
+      6,
+      33
+    ],
+    [
+      319,
+      107,
+      6,
+      33
+    ]
+  ],
+  "objects": [],
+  "exits": [
+    {
+      "id": "home_exit",
+      "point": [
+        430,
+        97
+      ],
+      "rect": [
+        424,
+        94.8,
+        12,
+        2.1
+      ],
+      "exit_direction": 1,
+      "arrow_rotation": -90,
+      "enabled": true,
+      "target_scene": "res://scenes/maps/klein_home.tscn",
+      "target_spawn": "FromCorridor"
+    },
+    {
+      "id": "stairs_exit",
+      "point": [
+        301,
+        121
+      ],
+      "rect": [
+        293,
+        121,
+        16,
+        3.1
+      ],
+      "exit_direction": 1,
+      "arrow_rotation": 90,
+      "enabled": true,
+      "target_scene": "res://scenes/maps/moretti_ground_floor.tscn",
+      "target_spawn": "FromUpstairs"
+    },
+    {
+      "id": "washroom_exit",
+      "point": [
+        110,
+        97
+      ],
+      "rect": [
+        104,
+        94.8,
+        12,
+        2.1
+      ],
+      "exit_direction": 1,
+      "arrow_rotation": -90,
+      "enabled": true,
+      "target_scene": "res://scenes/maps/moretti_washroom.tscn",
+      "target_spawn": "FromCorridor"
+    }
+  ]
+}

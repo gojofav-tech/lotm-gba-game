@@ -1,0 +1,595 @@
+{
+  "bounds": [
+    0,
+    0,
+    439.2,
+    219.6
+  ],
+  "spawn": [
+    118.035,
+    185.745
+  ],
+  "spawns": {
+    "FromZouteland": [
+      118.035,
+      185.745
+    ],
+    "FromDunn": [
+      265.35,
+      86.01
+    ],
+    "FromNeil": [
+      333.975,
+      87.84
+    ],
+    "FromChanis": [
+      406.26,
+      86.01
+    ]
+  },
+  "follow_camera": true,
+  "camera_offset": [
+    0,
+    -23.79
+  ],
+  "examine_radius": 15,
+  "solids": [
+    [
+      0,
+      0,
+      439.2,
+      75.03
+    ],
+    [
+      0,
+      0,
+      7.32,
+      219.6
+    ],
+    [
+      431.88,
+      0,
+      7.32,
+      219.6
+    ],
+    [
+      0,
+      214.11,
+      439.2,
+      5.49
+    ],
+    [
+      214.11,
+      0,
+      8.6925,
+      157.014
+    ],
+    [
+      59.475,
+      73.2,
+      116.205,
+      28.8225
+    ],
+    [
+      9.6075,
+      90.585,
+      32.94,
+      106.14
+    ],
+    [
+      186.66,
+      70.455,
+      16.47,
+      14.64
+    ],
+    [
+      237.9,
+      96.075,
+      50.325,
+      22.875
+    ],
+    [
+      253.455,
+      112.545,
+      18.3,
+      14.64
+    ],
+    [
+      364.17,
+      96.075,
+      52.155,
+      21.045
+    ],
+    [
+      384.3,
+      109.8,
+      16.47,
+      14.64
+    ],
+    [
+      308.355,
+      133.59,
+      49.41,
+      25.62
+    ],
+    [
+      324.825,
+      149.145,
+      18.3,
+      21.045
+    ]
+  ],
+  "exits": [
+    {
+      "id": "to_zouteland",
+      "point": [
+        118.035,
+        204.96
+      ],
+      "rect": [
+        103.395,
+        205.875,
+        29.28,
+        5.49
+      ],
+      "exit_direction": 1,
+      "arrow_rotation": 90,
+      "enabled": true,
+      "target_scene": "res://scenes/maps/zouteland_street.tscn",
+      "target_spawn": "FromBlackthorn"
+    }
+  ],
+  "objects": [
+    {
+      "id": "rozanne_reception",
+      "point": [
+        117.12,
+        108.885
+      ],
+      "lines": [
+        "Rozanne keeps the visitor ledger beside an inkwell and a brass bell."
+      ]
+    },
+    {
+      "id": "visitor_sofas",
+      "point": [
+        46.665,
+        142.74
+      ],
+      "lines": [
+        "The leather sofas face a brass lamp. A few magazines sit on the table between them."
+      ]
+    },
+    {
+      "id": "filing_clock",
+      "point": [
+        298.29,
+        81.435
+      ],
+      "lines": [
+        "The wall clock ticks above the partitioned office."
+      ]
+    },
+    {
+      "id": "leonard",
+      "point": [
+        293.715,
+        146.4
+      ],
+      "lines": [
+        "Leonard Mitchell leans beside the case desk, skimming a report."
+      ]
+    },
+    {
+      "id": "frye",
+      "point": [
+        402.6,
+        142.74
+      ],
+      "lines": [
+        "Frye has set the completed reports in a tidy pile."
+      ]
+    },
+    {
+      "id": "royale",
+      "point": [
+        366,
+        172.935
+      ],
+      "lines": [
+        "Royale stands by the duty ledger."
+      ]
+    },
+    {
+      "id": "to_dunn_office",
+      "point": [
+        265.35,
+        83.265
+      ],
+      "lines": [
+        "The wooden door leads to Captain Dunn Smith’s private office."
+      ],
+      "travel": {
+        "scene": "res://scenes/maps/blackthorn_dunn.tscn",
+        "spawn": "FromOffice"
+      }
+    },
+    {
+      "id": "to_alchemy",
+      "point": [
+        333.06,
+        83.265
+      ],
+      "lines": [
+        "The brass-bound door opens into Old Neil’s workroom."
+      ],
+      "travel": {
+        "scene": "res://scenes/maps/blackthorn_alchemy.tscn",
+        "spawn": "FromOffice"
+      }
+    },
+    {
+      "id": "to_lower_stair",
+      "point": [
+        406.26,
+        83.265
+      ],
+      "lines": [
+        "The iron-banded door is locked. A spare key is kept with Dunn’s case ledger."
+      ],
+      "travel": {
+        "scene": "res://scenes/maps/blackthorn_chanis.tscn",
+        "spawn": "FromOffice",
+        "requires_key": "blackthorn_lower_stair"
+      }
+    }
+  ],
+  "ambient_actors": [
+    {
+      "id": "Rozanne",
+      "point": [
+        108.885,
+        74.115
+      ],
+      "texture": "res://assets/sprites/blackthorn_cast.png",
+      "frames": [
+        [
+          0,
+          0,
+          48,
+          46
+        ]
+      ],
+      "scale": 0.49,
+      "footprint": [
+        8,
+        6
+      ],
+      "height_factor": 1.05
+    },
+    {
+      "id": "LeonardMitchell",
+      "point": [
+        294.63,
+        137.25
+      ],
+      "texture": "res://assets/sprites/blackthorn_cast.png",
+      "frames": [
+        [
+          48,
+          0,
+          48,
+          46
+        ]
+      ],
+      "scale": 0.5,
+      "footprint": [
+        8,
+        6
+      ],
+      "height_factor": 1.05
+    },
+    {
+      "id": "Frye",
+      "point": [
+        400.77,
+        134.505
+      ],
+      "texture": "res://assets/sprites/blackthorn_cast.png",
+      "frames": [
+        [
+          96,
+          0,
+          48,
+          46
+        ]
+      ],
+      "scale": 0.49,
+      "footprint": [
+        8,
+        6
+      ],
+      "height_factor": 1.05
+    },
+    {
+      "id": "Royale",
+      "point": [
+        368.745,
+        162.87
+      ],
+      "texture": "res://assets/sprites/blackthorn_cast.png",
+      "frames": [
+        [
+          0,
+          46,
+          48,
+          46
+        ]
+      ],
+      "scale": 0.48,
+      "footprint": [
+        8,
+        6
+      ],
+      "height_factor": 1.05
+    }
+  ],
+  "foreground": [
+    {
+      "id": "ReceptionCounter",
+      "base_y": 410,
+      "pixels": [
+        [
+          242,
+          267
+        ],
+        [
+          392,
+          267
+        ],
+        [
+          402,
+          261
+        ],
+        [
+          494,
+          261
+        ],
+        [
+          494,
+          267
+        ],
+        [
+          525,
+          266
+        ],
+        [
+          531,
+          232
+        ],
+        [
+          546,
+          231
+        ],
+        [
+          546,
+          266
+        ],
+        [
+          709,
+          266
+        ],
+        [
+          707,
+          411
+        ],
+        [
+          242,
+          411
+        ]
+      ]
+    },
+    {
+      "id": "Partition",
+      "base_y": 631,
+      "pixels": [
+        [
+          857,
+          23
+        ],
+        [
+          899,
+          23
+        ],
+        [
+          899,
+          632
+        ],
+        [
+          857,
+          632
+        ]
+      ]
+    },
+    {
+      "id": "OfficePlant",
+      "base_y": 341,
+      "pixels": [
+        [
+          733,
+          228
+        ],
+        [
+          757,
+          186
+        ],
+        [
+          783,
+          180
+        ],
+        [
+          816,
+          192
+        ],
+        [
+          850,
+          216
+        ],
+        [
+          850,
+          267
+        ],
+        [
+          829,
+          283
+        ],
+        [
+          816,
+          334
+        ],
+        [
+          790,
+          343
+        ],
+        [
+          758,
+          331
+        ],
+        [
+          750,
+          277
+        ]
+      ]
+    },
+    {
+      "id": "LeonardDesk",
+      "base_y": 475,
+      "pixels": [
+        [
+          958,
+          349
+        ],
+        [
+          970,
+          338
+        ],
+        [
+          1012,
+          338
+        ],
+        [
+          1012,
+          349
+        ],
+        [
+          1125,
+          348
+        ],
+        [
+          1130,
+          331
+        ],
+        [
+          1165,
+          348
+        ],
+        [
+          1165,
+          474
+        ],
+        [
+          958,
+          475
+        ]
+      ]
+    },
+    {
+      "id": "FryeDesk",
+      "base_y": 470,
+      "pixels": [
+        [
+          1469,
+          349
+        ],
+        [
+          1484,
+          339
+        ],
+        [
+          1526,
+          339
+        ],
+        [
+          1530,
+          349
+        ],
+        [
+          1638,
+          347
+        ],
+        [
+          1659,
+          318
+        ],
+        [
+          1672,
+          318
+        ],
+        [
+          1670,
+          342
+        ],
+        [
+          1681,
+          347
+        ],
+        [
+          1681,
+          470
+        ],
+        [
+          1469,
+          470
+        ]
+      ]
+    },
+    {
+      "id": "DutyDesk",
+      "base_y": 645,
+      "pixels": [
+        [
+          1246,
+          520
+        ],
+        [
+          1262,
+          517
+        ],
+        [
+          1263,
+          459
+        ],
+        [
+          1288,
+          443
+        ],
+        [
+          1305,
+          516
+        ],
+        [
+          1449,
+          517
+        ],
+        [
+          1449,
+          645
+        ],
+        [
+          1246,
+          645
+        ]
+      ]
+    }
+  ]
+}

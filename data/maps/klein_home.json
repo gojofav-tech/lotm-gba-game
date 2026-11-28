@@ -1,0 +1,427 @@
+{
+  "bounds": [
+	6,
+	4,
+	228,
+	152
+  ],
+  "spawn": [
+	118.1,
+	103.75
+  ],
+  "solids": [
+	[
+	  6,
+	  4,
+	  228,
+	  51.3
+	],
+	[
+	  6,
+	  4,
+	  5.7,
+	  152
+	],
+	[
+	  228.3,
+	  4,
+	  5.7,
+	  152
+	],
+	[
+	  6,
+	  150.3,
+	  228,
+	  5.7
+	],
+	[
+	  34.5,
+	  52.45,
+	  29.45,
+	  21.85
+	],
+	[
+	  90.55,
+	  53.4,
+	  58.9,
+	  20.9
+	],
+	[
+	  181.75,
+	  51.5,
+	  29.45,
+	  18.05
+	],
+	[
+	  25,
+	  127.5,
+	  39.9,
+	  19.95
+	],
+	[
+	  136.15,
+	  121.8,
+	  18.05,
+	  25.65
+	],
+	[
+	  113.35,
+	  75.25,
+	  13.3,
+	  13.3
+	]
+  ],
+  "examine_radius": 15,
+  "exits": [
+	{
+	  "id": "left_exit",
+	  "point": [
+		18.35,
+		98.05
+	  ],
+	  "rect": [
+		17.6,
+		94,
+		2,
+		8
+	  ],
+	  "exit_direction": -1,
+	  "enabled": true,
+	  "target_scene": "res://scenes/maps/moretti_corridor.tscn",
+	  "target_spawn": "FromHome"
+	},
+	{
+	  "id": "right_exit",
+	  "point": [
+		221.65,
+		98.05
+	  ],
+	  "rect": [
+		215.95,
+		91.4,
+		11.4,
+		13.3
+	  ],
+	  "exit_direction": 1,
+	  "enabled": false,
+	  "target_scene": "",
+	  "target_spawn": "SpawnPoint"
+	}
+  ],
+  "objects": [
+	{
+	  "id": "cabinet",
+	  "outfit": "formal",
+	  "name": "Cabinet",
+	  "point": [
+		48.75,
+		86.65
+	  ],
+	  "lines": [
+		"Both cabinet doors stand open above five drawers. Worn wood catches the red light.",
+        "Beside it, a pale pipe meets a mechanism with exposed gears. Its purpose is not yet clear."
+	  ]
+	},
+	{
+	  "id": "books",
+	  "name": "Books and desk",
+	  "point": [
+		90.55,
+		84.75
+	  ],
+	  "lines": [
+		"A neat stack of roughly eight books occupies the left side of the heavy wooden desk.",
+        "A dark red handprint stains the wood beside them. It is blood, not moonlight."
+	  ]
+	},
+	{
+	  "id": "notebook",
+	  "name": "Notebook",
+	  "point": [
+		103.85,
+		85.7
+	  ],
+	  "lines": [
+		"The notebook lies open to coarse yellow pages. Only a few short lines of unfamiliar black lettering mark each page.",
+        "Crimson moonlight falls through the window and washes across the desk."
+	  ]
+	},
+	{
+	  "id": "writing_tools",
+	  "name": "Ink and revolver",
+	  "point": [
+		150.4,
+		84.75
+	  ],
+	  "lines": [
+		"An embossed angel decorates the black ink bottle. A round-bodied pen lies beside its detached cap.",
+        "A brass revolver rests nearby. Nothing is picked up or used in this room preview."
+	  ]
+	},
+	{
+	  "id": "stove",
+	  "name": "Cooking corner",
+	  "point": [
+		190.3,
+		81.9
+	  ],
+	  "lines": [
+		"A coal stove and iron utensils occupy the corner near the desk. The pot is empty.",
+        "Above them, pale pipes run toward a glass wall lamp enclosed in black metal. Its warm glow touches the nearby wall."
+	  ]
+	},
+	{
+	  "id": "mirror",
+	  "name": "Cracked mirror",
+	  "point": [
+		144.7,
+		112.3
+	  ],
+	  "lines": [
+        "The dressing mirror faces the desk, catching the crimson light. Two cracks cross its glass."
+	  ]
+	}
+  ],
+  "spawns": {
+	"FromCorridor": [
+	  40,
+	  98.05
+	]
+  },
+  "foreground": [
+	{
+	  "id": "ChairBack",
+	  "base_y": 570,
+	  "pixels": [
+		[
+		  722,
+		  450
+		],
+		[
+		  731,
+		  447
+		],
+		[
+		  746,
+		  452
+		],
+		[
+		  780,
+		  453
+		],
+		[
+		  804,
+		  447
+		],
+		[
+		  813,
+		  450
+		],
+		[
+		  809,
+		  487
+		],
+		[
+		  813,
+		  525
+		],
+		[
+		  808,
+		  534
+		],
+		[
+		  806,
+		  571
+		],
+		[
+		  796,
+		  571
+		],
+		[
+		  794,
+		  540
+		],
+		[
+		  739,
+		  540
+		],
+		[
+		  738,
+		  571
+		],
+		[
+		  728,
+		  571
+		],
+		[
+		  725,
+		  534
+		],
+		[
+		  720,
+		  527
+		],
+		[
+		  724,
+		  493
+		]
+	  ]
+	},
+	{
+	  "id": "StandingMirror",
+	  "base_y": 961,
+	  "pixels": [
+		[
+		  877,
+		  935
+		],
+		[
+		  883,
+		  921
+		],
+		[
+		  883,
+		  857
+		],
+		[
+		  878,
+		  842
+		],
+		[
+		  886,
+		  834
+		],
+		[
+		  895,
+		  837
+		],
+		[
+		  895,
+		  797
+		],
+		[
+		  907,
+		  782
+		],
+		[
+		  932,
+		  776
+		],
+		[
+		  954,
+		  779
+		],
+		[
+		  976,
+		  791
+		],
+		[
+		  978,
+		  836
+		],
+		[
+		  986,
+		  834
+		],
+		[
+		  994,
+		  842
+		],
+		[
+		  988,
+		  860
+		],
+		[
+		  988,
+		  919
+		],
+		[
+		  995,
+		  936
+		],
+		[
+		  994,
+		  962
+		],
+		[
+		  977,
+		  962
+		],
+		[
+		  973,
+		  948
+		],
+		[
+		  900,
+		  948
+		],
+		[
+		  895,
+		  963
+		],
+		[
+		  877,
+		  963
+		]
+	  ]
+	},
+	{
+	  "id": "BedFrame",
+	  "base_y": 958,
+	  "pixels": [
+		[
+		  127,
+		  825
+		],
+		[
+		  144,
+		  825
+		],
+		[
+		  145,
+		  837
+		],
+		[
+		  375,
+		  837
+		],
+		[
+		  378,
+		  825
+		],
+		[
+		  391,
+		  825
+		],
+		[
+		  395,
+		  841
+		],
+		[
+		  395,
+		  958
+		],
+		[
+		  378,
+		  961
+		],
+		[
+		  375,
+		  943
+		],
+		[
+		  145,
+		  943
+		],
+		[
+		  143,
+		  960
+		],
+		[
+		  126,
+		  960
+		]
+	  ]
+	}
+  ]
+}

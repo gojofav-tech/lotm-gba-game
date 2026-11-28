@@ -1,0 +1,566 @@
+{
+  "bounds": [
+    0,
+    0,
+    480,
+    240
+  ],
+  "follow_camera": true,
+  "camera_offset": [
+    0,
+    -15
+  ],
+  "examine_radius": 16,
+  "spawn": [
+    241,
+    211
+  ],
+  "spawns": {
+    "FromCircusSquare": [
+      241,
+      211
+    ],
+    "FromMunicipalSquare": [
+      445,
+      169
+    ]
+  },
+  "solids": [
+    [
+      0,
+      0,
+      4,
+      240
+    ],
+    [
+      476,
+      0,
+      4,
+      240
+    ],
+    [
+      0,
+      0,
+      480,
+      3
+    ],
+    [
+      0,
+      237,
+      480,
+      3
+    ],
+    [
+      0,
+      0,
+      480,
+      140.428
+    ],
+    [
+      0,
+      185.344,
+      182.368,
+      54.656
+    ],
+    [
+      296.55,
+      185.344,
+      183.45,
+      54.656
+    ],
+    [
+      327.937,
+      140.428,
+      28.41,
+      10.823
+    ],
+    [
+      71.161,
+      145.569,
+      4.329,
+      2.706
+    ],
+    [
+      194.543,
+      145.569,
+      4.329,
+      2.706
+    ],
+    [
+      390.71,
+      145.569,
+      4.329,
+      2.706
+    ]
+  ],
+  "exits": [
+    {
+      "id": "to_circus_square",
+      "point": [
+        241,
+        222
+      ],
+      "rect": [
+        188,
+        225,
+        103,
+        8
+      ],
+      "exit_direction": 1,
+      "arrow_rotation": 90,
+      "enabled": true,
+      "target_scene": "res://scenes/maps/circus_square.tscn",
+      "target_spawn": "FromDaffodil"
+    },
+    {
+      "id": "to_municipal_square",
+      "point": [
+        465,
+        169
+      ],
+      "rect": [
+        465,
+        154,
+        7,
+        25
+      ],
+      "exit_direction": 1,
+      "arrow_rotation": 0,
+      "enabled": true,
+      "target_scene": "res://scenes/maps/municipal_square.tscn",
+      "target_spawn": "FromDaffodil"
+    }
+  ],
+  "objects": [
+    {
+      "id": "daffodil_unit_2",
+      "point": [
+        268.14,
+        149.087
+      ],
+      "lines": [
+        "No. 2, Daffodil Street. Warm lamplight shows behind the curtains. Above the front garden is a little balcony."
+      ]
+    },
+    {
+      "id": "daffodil_milk_cart",
+      "point": [
+        339.572,
+        158.828
+      ],
+      "lines": [
+        "The milk cart smells faintly of tin and fresh straw."
+      ]
+    },
+    {
+      "id": "daffodil_gardens",
+      "point": [
+        142.593,
+        148.816
+      ],
+      "lines": [
+        "Small hedges and white flowers sit behind freshly painted ironwork."
+      ]
+    }
+  ],
+  "lamps": [
+    [
+      73.326,
+      146.922
+    ],
+    [
+      196.708,
+      146.922
+    ],
+    [
+      392.875,
+      146.922
+    ]
+  ],
+  "lit_windows": [
+    [
+      219.166,
+      103.089
+    ],
+    [
+      45.998,
+      108.771
+    ],
+    [
+      414.521,
+      110.936
+    ]
+  ],
+  "foreground": [
+    {
+      "id": "WestDaffodilLamp",
+      "base_y": 546,
+      "pixels": [
+        [
+          257,
+          546
+        ],
+        [
+          264,
+          536
+        ],
+        [
+          264,
+          399
+        ],
+        [
+          255,
+          369
+        ],
+        [
+          258,
+          362
+        ],
+        [
+          268,
+          350
+        ],
+        [
+          275,
+          350
+        ],
+        [
+          285,
+          362
+        ],
+        [
+          287,
+          369
+        ],
+        [
+          278,
+          399
+        ],
+        [
+          278,
+          536
+        ],
+        [
+          285,
+          546
+        ]
+      ]
+    },
+    {
+      "id": "CenterDaffodilLamp",
+      "base_y": 546,
+      "pixels": [
+        [
+          713,
+          546
+        ],
+        [
+          720,
+          536
+        ],
+        [
+          720,
+          394
+        ],
+        [
+          711,
+          364
+        ],
+        [
+          714,
+          357
+        ],
+        [
+          724,
+          345
+        ],
+        [
+          731,
+          345
+        ],
+        [
+          741,
+          357
+        ],
+        [
+          743,
+          364
+        ],
+        [
+          734,
+          394
+        ],
+        [
+          734,
+          536
+        ],
+        [
+          741,
+          546
+        ]
+      ]
+    },
+    {
+      "id": "EastDaffodilLamp",
+      "base_y": 546,
+      "pixels": [
+        [
+          1437,
+          546
+        ],
+        [
+          1444,
+          536
+        ],
+        [
+          1444,
+          396
+        ],
+        [
+          1435,
+          366
+        ],
+        [
+          1438,
+          359
+        ],
+        [
+          1448,
+          347
+        ],
+        [
+          1455,
+          347
+        ],
+        [
+          1465,
+          359
+        ],
+        [
+          1467,
+          366
+        ],
+        [
+          1458,
+          396
+        ],
+        [
+          1458,
+          536
+        ],
+        [
+          1465,
+          546
+        ]
+      ]
+    },
+    {
+      "id": "MilkDeliveryCart",
+      "base_y": 559,
+      "pixels": [
+        [
+          1174,
+          507
+        ],
+        [
+          1167,
+          497
+        ],
+        [
+          1214,
+          498
+        ],
+        [
+          1218,
+          476
+        ],
+        [
+          1240,
+          483
+        ],
+        [
+          1243,
+          468
+        ],
+        [
+          1260,
+          468
+        ],
+        [
+          1265,
+          484
+        ],
+        [
+          1276,
+          472
+        ],
+        [
+          1294,
+          476
+        ],
+        [
+          1298,
+          491
+        ],
+        [
+          1309,
+          503
+        ],
+        [
+          1312,
+          529
+        ],
+        [
+          1304,
+          532
+        ],
+        [
+          1287,
+          556
+        ],
+        [
+          1265,
+          559
+        ],
+        [
+          1247,
+          551
+        ],
+        [
+          1235,
+          531
+        ],
+        [
+          1219,
+          554
+        ],
+        [
+          1209,
+          555
+        ],
+        [
+          1210,
+          521
+        ],
+        [
+          1190,
+          515
+        ]
+      ]
+    }
+  ],
+  "ambient_actors": [
+    {
+      "id": "DaffodilResident",
+      "point": [
+        110.936,
+        168.839
+      ],
+      "texture": "res://assets/sprites/golden_indus_residents.png",
+      "frames": [
+        [
+          0,
+          46,
+          48,
+          46
+        ],
+        [
+          48,
+          46,
+          48,
+          46
+        ],
+        [
+          96,
+          46,
+          48,
+          46
+        ]
+      ],
+      "scale": 0.49,
+      "footprint": [
+        9,
+        7
+      ],
+      "shadow": [
+        13,
+        6
+      ],
+      "speed": 10,
+      "route": [
+        72,
+        206
+      ],
+      "bypass": true,
+      "frame_time": 0.17,
+      "idle_frame": 1,
+      "art_direction": 1
+    },
+    {
+      "id": "Milkman",
+      "point": [
+        361.759,
+        148.816
+      ],
+      "texture": "res://assets/sprites/tingen_residents_v2.png",
+      "frames": [
+        [
+          48,
+          92,
+          48,
+          46
+        ]
+      ],
+      "scale": 0.5,
+      "footprint": [
+        9,
+        7
+      ],
+      "shadow": [
+        13,
+        6
+      ],
+      "direction": -1
+    }
+  ],
+  "litter": [
+    [
+      124.194,
+      149.899,
+      "leaves"
+    ],
+    [
+      189.402,
+      185.885,
+      "leaves"
+    ],
+    [
+      287.08,
+      179.662,
+      "leaves"
+    ]
+  ],
+  "wet_reflections": [
+    [
+      68.726,
+      146.652,
+      10.823,
+      9.741,
+      "e6b57f38"
+    ],
+    [
+      191.297,
+      146.652,
+      12.176,
+      9.741,
+      "e6b57f3f"
+    ],
+    [
+      388.546,
+      146.652,
+      11.635,
+      8.658,
+      "e6b57f38"
+    ]
+  ]
+}

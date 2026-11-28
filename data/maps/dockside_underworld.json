@@ -1,0 +1,583 @@
+{
+  "bounds": [
+    0,
+    0,
+    480,
+    240
+  ],
+  "spawn": [
+    30,
+    181
+  ],
+  "spawns": {
+    "FromDocks": [
+      30,
+      181
+    ]
+  },
+  "follow_camera": true,
+  "camera_offset": [
+    0,
+    -62
+  ],
+  "examine_radius": 16,
+  "solids": [
+    [
+      0,
+      0,
+      4,
+      240
+    ],
+    [
+      476,
+      0,
+      4,
+      240
+    ],
+    [
+      0,
+      0,
+      480,
+      5
+    ],
+    [
+      0,
+      236,
+      480,
+      4
+    ],
+    [
+      147,
+      0,
+      35,
+      99
+    ]
+  ],
+  "solid_polygons": [
+    [
+      [
+        0,
+        0
+      ],
+      [
+        149.087,
+        0
+      ],
+      [
+        149.087,
+        101.195
+      ],
+      [
+        150.71,
+        153.416
+      ],
+      [
+        135.558,
+        156.663
+      ],
+      [
+        4.329,
+        156.663
+      ],
+      [
+        0,
+        145.569
+      ]
+    ],
+    [
+      [
+        176.415,
+        0
+      ],
+      [
+        480,
+        0
+      ],
+      [
+        480,
+        156.392
+      ],
+      [
+        184.803,
+        156.392
+      ],
+      [
+        176.685,
+        154.769
+      ]
+    ],
+    [
+      [
+        0,
+        211.319
+      ],
+      [
+        22.728,
+        211.319
+      ],
+      [
+        43.833,
+        214.025
+      ],
+      [
+        46.268,
+        222.142
+      ],
+      [
+        63.315,
+        225.66
+      ],
+      [
+        64.126,
+        240
+      ],
+      [
+        0,
+        240
+      ]
+    ],
+    [
+      [
+        480,
+        207.26
+      ],
+      [
+        459.977,
+        210.778
+      ],
+      [
+        449.154,
+        216.46
+      ],
+      [
+        438.602,
+        215.919
+      ],
+      [
+        438.061,
+        227.283
+      ],
+      [
+        426.967,
+        229.989
+      ],
+      [
+        426.967,
+        240
+      ],
+      [
+        480,
+        240
+      ]
+    ]
+  ],
+  "exits": [
+    {
+      "id": "to_tussock_docks",
+      "point": [
+        16,
+        181
+      ],
+      "rect": [
+        8,
+        171,
+        7,
+        20
+      ],
+      "exit_direction": -1,
+      "enabled": true,
+      "target_scene": "res://scenes/maps/tussock_docks.tscn",
+      "target_spawn": "FromDockside"
+    }
+  ],
+  "objects": [
+    {
+      "id": "evil_dragon_bar",
+      "point": [
+        86,
+        161
+      ],
+      "lines": [
+        "Smoke has blackened the dragon painted on the sign. Red light falls across the iron studs of the shut door."
+      ]
+    },
+    {
+      "id": "dockside_notice_board",
+      "point": [
+        220,
+        161
+      ],
+      "lines": [
+        "Bravehearts boxing. Four rounds after the last unloading bell. Ask the ring steward for a place.",
+        "Private bounty. A reward for word of a missing crate marked with a black anchor. Bring the tally slip to the back door."
+      ]
+    },
+    {
+      "id": "bravehearts_bar",
+      "point": [
+        285,
+        161
+      ],
+      "lines": [
+        "The frosted windows turn amber as figures pass inside. A few empty ale barrels stand in a row by the door."
+      ]
+    },
+    {
+      "id": "kaspars_range_door",
+      "point": [
+        449,
+        161
+      ],
+      "lines": [
+        "The reinforced side door is bolted. A brass tag gives a name in small letters. Kaspars Kalinin."
+      ]
+    },
+    {
+      "id": "back_lane_gate",
+      "point": [
+        163,
+        108
+      ],
+      "lines": [
+        "The narrow lane ends at a locked gate. Fog clings to the bars."
+      ]
+    }
+  ],
+  "ambient_actors": [
+    {
+      "id": "RedLanternLoiterer",
+      "point": [
+        55,
+        166
+      ],
+      "texture": "res://assets/sprites/dockside_residents.png",
+      "frames": [
+        [
+          0,
+          0,
+          48,
+          46
+        ]
+      ],
+      "scale": 0.49,
+      "footprint": [
+        9,
+        7
+      ],
+      "shadow": [
+        12,
+        5
+      ]
+    },
+    {
+      "id": "PassageLoiterer",
+      "point": [
+        182,
+        166
+      ],
+      "texture": "res://assets/sprites/dockside_residents.png",
+      "frames": [
+        [
+          48,
+          0,
+          48,
+          46
+        ]
+      ],
+      "scale": 0.49,
+      "footprint": [
+        9,
+        7
+      ],
+      "shadow": [
+        12,
+        5
+      ],
+      "art_direction": -1,
+      "direction": -1
+    },
+    {
+      "id": "FrostedWindowLoiterer",
+      "point": [
+        330,
+        163
+      ],
+      "texture": "res://assets/sprites/dockside_residents.png",
+      "frames": [
+        [
+          96,
+          0,
+          48,
+          46
+        ]
+      ],
+      "scale": 0.49,
+      "footprint": [
+        9,
+        7
+      ],
+      "shadow": [
+        12,
+        5
+      ],
+      "direction": -1
+    },
+    {
+      "id": "QuayWorker",
+      "point": [
+        308,
+        198
+      ],
+      "texture": "res://assets/sprites/dockside_residents.png",
+      "frames": [
+        [
+          0,
+          46,
+          48,
+          46
+        ],
+        [
+          48,
+          46,
+          48,
+          46
+        ],
+        [
+          96,
+          46,
+          48,
+          46
+        ],
+        [
+          48,
+          46,
+          48,
+          46
+        ]
+      ],
+      "scale": 0.49,
+      "footprint": [
+        9,
+        7
+      ],
+      "shadow": [
+        12,
+        5
+      ],
+      "speed": 11,
+      "route": [
+        140,
+        410
+      ],
+      "frame_time": 0.16,
+      "idle_frame": 1,
+      "bypass": true
+    },
+    {
+      "id": "OffDutyDockhand",
+      "point": [
+        405,
+        170
+      ],
+      "texture": "res://assets/sprites/tingen_residents_v2.png",
+      "frames": [
+        [
+          48,
+          276,
+          48,
+          46
+        ]
+      ],
+      "scale": 0.49,
+      "footprint": [
+        9,
+        7
+      ],
+      "shadow": [
+        12,
+        5
+      ],
+      "direction": -1
+    }
+  ],
+  "foreground": [
+    {
+      "id": "WestCargo",
+      "base_y": 849,
+      "pixels": [
+        [
+          0,
+          728
+        ],
+        [
+          85,
+          728
+        ],
+        [
+          93,
+          736
+        ],
+        [
+          93,
+          769
+        ],
+        [
+          146,
+          763
+        ],
+        [
+          163,
+          777
+        ],
+        [
+          164,
+          815
+        ],
+        [
+          221,
+          823
+        ],
+        [
+          233,
+          842
+        ],
+        [
+          227,
+          858
+        ],
+        [
+          164,
+          861
+        ],
+        [
+          0,
+          860
+        ]
+      ]
+    },
+    {
+      "id": "EastCargo",
+      "base_y": 862,
+      "pixels": [
+        [
+          1774,
+          730
+        ],
+        [
+          1727,
+          727
+        ],
+        [
+          1707,
+          737
+        ],
+        [
+          1700,
+          762
+        ],
+        [
+          1653,
+          761
+        ],
+        [
+          1620,
+          770
+        ],
+        [
+          1618,
+          832
+        ],
+        [
+          1634,
+          857
+        ],
+        [
+          1774,
+          871
+        ]
+      ]
+    }
+  ],
+  "lamps": [
+    [
+      227,
+      77
+    ],
+    [
+      409,
+      77
+    ]
+  ],
+  "flickering_lamp": [
+    109.3,
+    104
+  ],
+  "flickering_lamp_color": "f94637",
+  "lit_windows": [
+    [
+      348,
+      106
+    ],
+    [
+      386,
+      105
+    ]
+  ],
+  "wet_reflections": [
+    [
+      109,
+      176,
+      17,
+      28,
+      "d54a3f38"
+    ],
+    [
+      228,
+      177,
+      16,
+      24,
+      "b68e5931"
+    ],
+    [
+      347,
+      181,
+      20,
+      19,
+      "b98f5c27"
+    ],
+    [
+      386,
+      168,
+      14,
+      18,
+      "cb976126"
+    ]
+  ],
+  "litter": [
+    [
+      32,
+      165,
+      "paper"
+    ],
+    [
+      72,
+      211,
+      "paper"
+    ],
+    [
+      160,
+      149,
+      "paper"
+    ],
+    [
+      421,
+      222,
+      "paper"
+    ],
+    [
+      422,
+      198,
+      "paper"
+    ]
+  ]
+}

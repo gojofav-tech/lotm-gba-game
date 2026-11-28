@@ -1,0 +1,17 @@
+[
+  [
+    "corridor",
+    "C:/Lotm Gba Game/lotm-gba/assets/maps/moretti_corridor_v2.png",
+    "Edit corridor preserve EXACT dimensions3:1, all small door sizes positions, floor boundaries and stairs opening. Turn OFF ALL five gas lamps, remove ALL amber halos. Night hallway very dark dominated only by crimson moonlight from left window, with faint neutral fill so paths remain readable. Add tiny tarnished brass numbers201,202,203,204 on four apartment doors from left to right, washroom sign retained. Restrained peeling plaster/wallpaper, scuffs. Add simple thin wooden banister around SIDES of existing stairwell and short top corner posts, leave center approach OPEN. Topdown parallel steps unchanged, no grand perspective railings. Same pixel art, no characters."
+  ],
+  [
+    "room",
+    "C:/Lotm Gba Game/lotm-gba/assets/maps/klein_room_v4.png",
+    "Edit room preserve exact3:2 dimensions ALL object positions and sizes lighting and floor. Remove gas meter and piping from LEFT wall, restore plain plaster there. Install small exposed gear/bearing gas meter on RIGHT wall above stove connected cohesively by gray-white pipe to existing amber wall lamp, all same right-hand wall. Bed stays same footprint add second pillow beside first to suggest shared bed. Mirror same bottom-right footprint slightly angled toward desk/player show narrow reflective glass with TWO fine diagonal cracks rather than only solid wooden back, not facing camera squarely. Preserve book desk chair, crimson light, mats, sprite scale no characters. Same detailed pixel art."
+  ],
+  [
+    "ground",
+    "C:/Lotm Gba Game/lotm-gba/assets/maps/moretti_corridor_v2.png",
+    "Create NEW 3:2 orthographic TOPDOWN 2D RPG background in reference's pixel art style. Cramped cheap Victorian apartment GROUND FLOOR hallway, not perspectivevanishingpoint. Layout240x160world: north wall upperthird; left side wooden stair ascending north at x15%-30% y25%-55%, simple parallel treads; dark storage recess beneath/alongside stairs with old crates,broom,smallcoalbin occupying x5%-28% y60%-80%. Closed landlord plain small wooden apartment door at x45% on northwall, height approx30worldunits. Tin mailboxes and small noticeboard on wall x60%-75%. Exposedgraygaspipe leads SINGLE DIM amber walllamp. Heavy plain wooden FRONT EXIT door with frostedglass pane and worn mat at x87% northwall, same modest smallhumanscale. Clear floor horizontal path y58%-76%, wornplanks, scuffedplaster, restrainedcracks. Dim nighttime but navigable. Bottomwallcutaway. No characters no UI no labels. Show whole map no cropping. No windows besides frosted door. Image is style reference only, do not duplicate corridor. No huge doors no grandstairs."
+  ]
+]

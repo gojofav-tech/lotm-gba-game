@@ -1,0 +1,520 @@
+{
+	"rivers": [
+		{
+			"name": "Tussock River",
+			"point": [
+				0.265,
+				0.755
+			]
+		},
+		{
+			"name": "Khoy River",
+			"point": [
+				0.862,
+				0.257
+			]
+		}
+	],
+	"districts": [
+		{
+			"name": "West Borough",
+			"point": [
+				0.202,
+				0.263
+			],
+			"landmarks": [
+				{
+					"name": "Iron Cross Street",
+					"scenes": [
+						"iron_cross_street"
+					],
+					"icon": "house",
+					"anchor": {
+						"block": "iron_cross_street",
+						"point": [
+							212,
+							126
+						]
+					}
+				},
+				{
+					"name": "Moretti apartment",
+					"scenes": [
+						"klein_home",
+						"moretti_corridor",
+						"moretti_ground_floor",
+						"moretti_washroom"
+					],
+					"icon": "house",
+					"anchor": {
+						"block": "iron_cross_street",
+						"point": [
+							104,
+							82
+						]
+					}
+				},
+				{
+					"name": "Smyrin Bakery",
+					"scenes": [
+						"iron_cross_street"
+					],
+					"examine_id": "bakery",
+					"icon": "bakery",
+					"anchor": {
+						"block": "iron_cross_street",
+						"point": [
+							441,
+							93
+						]
+					}
+				},
+				{
+					"name": "Circus Square",
+					"scenes": [
+						"circus_square"
+					],
+					"icon": "circus",
+					"anchor": {
+						"block": "circus_square",
+						"point": [
+							240.812,
+							135.287
+						]
+					}
+				},
+				{
+					"name": "No. 2 Daffodil Street",
+					"scenes": [
+						"daffodil_street"
+					],
+					"icon": "house",
+					"anchor": {
+						"block": "daffodil_street",
+						"point": [
+							268.14,
+							149.087
+						]
+					}
+				},
+				{
+					"name": "Lower Street",
+					"scenes": [
+						"lower_street"
+					],
+					"icon": "house",
+					"anchor": {
+						"block": "lower_street",
+						"point": [
+							174.25,
+							144.758
+						]
+					}
+				},
+				{
+					"name": "West District Poorhouse",
+					"scenes": [
+						"west_district_poorhouse"
+					],
+					"icon": "civic",
+					"anchor": {
+						"block": "west_district_poorhouse",
+						"point": [
+							241.082,
+							172.627
+						]
+					}
+				}
+			]
+		},
+		{
+			"name": "North Borough",
+			"point": [
+				0.461,
+				0.061
+			],
+			"landmarks": [
+				{
+					"name": "Saint Selena Cathedral",
+					"scenes": [
+						"red_moonlight_street"
+					],
+					"icon": "cathedral",
+					"anchor": {
+						"block": "red_moonlight_street",
+						"point": [
+							241,
+							121
+						]
+					}
+				},
+				{
+					"name": "Red Moonlight Street",
+					"scenes": [
+						"cathedral_back_passage"
+					],
+					"icon": "cathedral",
+					"anchor": {
+						"block": "cathedral_back_passage",
+						"point": [
+							120,
+							125
+						]
+					}
+				},
+				{
+					"name": "Blackthorn Security Company",
+					"scenes": [
+						"zouteland_street",
+						"blackthorn_office",
+						"blackthorn_dunn",
+						"blackthorn_alchemy",
+						"blackthorn_chanis"
+					],
+					"icon": "civic",
+					"anchor": {
+						"block": "zouteland_street",
+						"point": [
+							244,
+							121
+						]
+					}
+				},
+				{
+					"name": "Old Verne’s Restaurant",
+					"scenes": [
+						"zouteland_street"
+					],
+					"examine_id": "old_verne",
+					"icon": "bakery",
+					"anchor": {
+						"block": "zouteland_street",
+						"point": [
+							94,
+							121
+						]
+					}
+				},
+				{
+					"name": "Wilkell Hat & Cloak Shop",
+					"scenes": [
+						"zouteland_street"
+					],
+					"examine_id": "wilkell",
+					"icon": "house",
+					"anchor": {
+						"block": "zouteland_street",
+						"point": [
+							407,
+							122
+						]
+					}
+				},
+				{
+					"name": "Tingen Divination Club",
+					"scenes": [
+						"howes_street"
+					],
+					"icon": "university",
+					"anchor": {
+						"block": "howes_street",
+						"point": [
+							167,
+							124
+						]
+					}
+				},
+				{
+					"name": "Welch’s Residence",
+					"scenes": [
+						"howes_street"
+					],
+					"examine_id": "welch_residence",
+					"icon": "house",
+					"anchor": {
+						"block": "howes_street",
+						"point": [
+							310,
+							130
+						]
+					}
+				},
+				{
+					"name": "Hanass Vincent’s house",
+					"scenes": [
+						"howes_street"
+					],
+					"examine_id": "vincent_home",
+					"icon": "house",
+					"anchor": {
+						"block": "howes_street",
+						"point": [
+							424,
+							126
+						]
+					}
+				}
+			]
+		},
+		{
+			"name": "Golden Indus",
+			"point": [
+				0.58,
+				0.549
+			],
+			"landmarks": [
+				{
+					"name": "Municipal Square",
+					"scenes": [
+						"municipal_square"
+					],
+					"icon": "fountain",
+					"anchor": {
+						"block": "municipal_square",
+						"point": [
+							232,
+							222
+						]
+					}
+				},
+				{
+					"name": "Deweyville Library",
+					"scenes": [
+						"golden_indus_commercial_street"
+					],
+					"icon": "library",
+					"anchor": {
+						"block": "golden_indus_commercial_street",
+						"point": [
+							166,
+							165
+						]
+					}
+				},
+				{
+					"name": "Harrods Department Store",
+					"scenes": [
+						"golden_indus_commercial_street"
+					],
+					"examine_id": "harrods",
+					"icon": "civic",
+					"anchor": {
+						"block": "golden_indus_commercial_street",
+						"point": [
+							341,
+							165
+						]
+					}
+				},
+				{
+					"name": "Backlund Bank, Tingen Branch",
+					"scenes": [
+						"golden_indus_commercial_street"
+					],
+					"examine_id": "backlund_bank",
+					"icon": "civic",
+					"anchor": {
+						"block": "golden_indus_commercial_street",
+						"point": [
+							48,
+							165
+						]
+					}
+				},
+				{
+					"name": "Tingen Police Headquarters",
+					"scenes": [
+						"golden_indus_commercial_street"
+					],
+					"examine_id": "tingen_police_hq",
+					"icon": "civic",
+					"anchor": {
+						"block": "golden_indus_commercial_street",
+						"point": [
+							444,
+							174
+						]
+					}
+				}
+			]
+		},
+		{
+			"name": "East Borough",
+			"point": [
+				0.85,
+				0.67
+			],
+			"landmarks": [
+				{
+					"name": "East Riverfront and bridge",
+					"scenes": [
+						"east_riverfront"
+					],
+					"icon": "bridge",
+					"anchor": {
+						"block": "east_riverfront",
+						"point": [
+							240,
+							140
+						]
+					}
+				},
+				{
+					"name": "Khoy University",
+					"scenes": [
+						"khoy_university"
+					],
+					"icon": "university",
+					"anchor": {
+						"block": "khoy_university",
+						"point": [
+							240,
+							129
+						]
+					}
+				},
+				{
+					"name": "History Department",
+					"scenes": [
+						"khoy_university"
+					],
+					"examine_id": "history_wing",
+					"icon": "university",
+					"anchor": {
+						"block": "khoy_university",
+						"point": [
+							373,
+							128
+						]
+					}
+				},
+				{
+					"name": "Tingen University",
+					"scenes": [
+						"vlad_street"
+					],
+					"icon": "university",
+					"anchor": {
+						"block": "vlad_street",
+						"point": [
+							140,
+							129
+						]
+					}
+				},
+				{
+					"name": "Lawson Darkwade’s Herb Store",
+					"scenes": [
+						"vlad_street"
+					],
+					"examine_id": "lawson_herbs",
+					"icon": "house",
+					"anchor": {
+						"block": "vlad_street",
+						"point": [
+							418,
+							129
+						]
+					}
+				}
+			]
+		},
+		{
+			"name": "South Borough",
+			"point": [
+				0.553,
+				0.932
+			],
+			"landmarks": [
+				{
+					"name": "Tussock River Docks",
+					"scenes": [
+						"tussock_docks"
+					],
+					"icon": "steamer",
+					"anchor": {
+						"block": "tussock_docks",
+						"point": [
+							160,
+							180
+						]
+					}
+				},
+				{
+					"name": "Warehouse District",
+					"scenes": [
+						"tussock_docks"
+					],
+					"examine_id": "cargo_warehouse",
+					"icon": "warehouse",
+					"anchor": {
+						"block": "tussock_docks",
+						"point": [
+							231,
+							109
+						]
+					}
+				},
+				{
+					"name": "Dockside Underworld Alley",
+					"scenes": [
+						"dockside_underworld"
+					],
+					"icon": "lantern",
+					"anchor": {
+						"block": "dockside_underworld",
+						"point": [
+							168,
+							181
+						]
+					}
+				},
+				{
+					"name": "Evil Dragon Bar",
+					"scenes": [
+						"dockside_underworld"
+					],
+					"examine_id": "evil_dragon_bar",
+					"icon": "lantern",
+					"anchor": {
+						"block": "dockside_underworld",
+						"point": [
+							86,
+							161
+						]
+					}
+				},
+				{
+					"name": "Bravehearts Bar",
+					"scenes": [
+						"dockside_underworld"
+					],
+					"examine_id": "bravehearts_bar",
+					"icon": "lantern",
+					"anchor": {
+						"block": "dockside_underworld",
+						"point": [
+							285,
+							161
+						]
+					}
+				},
+				{
+					"name": "Kaspars Kalinin’s side door",
+					"scenes": [
+						"dockside_underworld"
+					],
+					"examine_id": "kaspars_range_door",
+					"icon": "house",
+					"anchor": {
+						"block": "dockside_underworld",
+						"point": [
+							449,
+							161
+						]
+					}
+				}
+			]
+		}
+	]
+}

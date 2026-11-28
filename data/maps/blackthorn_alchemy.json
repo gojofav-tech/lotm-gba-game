@@ -1,0 +1,219 @@
+{
+  "bounds": [
+    0,
+    0,
+    161.04,
+    161.04
+  ],
+  "spawn": [
+    80.52,
+    134.505
+  ],
+  "spawns": {
+    "FromOffice": [
+      80.52,
+      134.505
+    ]
+  },
+  "examine_radius": 14,
+  "solids": [
+    [
+      0,
+      0,
+      161.04,
+      63.135
+    ],
+    [
+      0,
+      0,
+      4.575,
+      161.04
+    ],
+    [
+      156.465,
+      0,
+      4.575,
+      161.04
+    ],
+    [
+      0,
+      155.55,
+      161.04,
+      5.49
+    ],
+    [
+      7.32,
+      59.475,
+      84.18,
+      21.96
+    ],
+    [
+      40.26,
+      75.945,
+      12.81,
+      9.15
+    ],
+    [
+      92.415,
+      63.135,
+      21.96,
+      15.555
+    ],
+    [
+      116.205,
+      62.22,
+      38.43,
+      17.385
+    ]
+  ],
+  "exits": [
+    {
+      "id": "to_staff_office",
+      "point": [
+        80.52,
+        149.145
+      ],
+      "rect": [
+        67.71,
+        149.145,
+        25.62,
+        6.405
+      ],
+      "exit_direction": 1,
+      "arrow_rotation": 90,
+      "enabled": true,
+      "target_scene": "res://scenes/maps/blackthorn_office.tscn",
+      "target_spawn": "FromNeil"
+    }
+  ],
+  "objects": [
+    {
+      "id": "alchemy_workbench",
+      "point": [
+        47.58,
+        90.585
+      ],
+      "lines": [
+        "Glass vials, dried herbs and a brass balance sit on the workbench."
+      ]
+    },
+    {
+      "id": "ritual_tray",
+      "point": [
+        75.945,
+        89.67
+      ],
+      "lines": [
+        "A lined tray holds small silver ritual daggers among the glass vessels."
+      ]
+    },
+    {
+      "id": "locked_armory",
+      "point": [
+        134.505,
+        86.925
+      ],
+      "lines": [
+        "Both gun cabinets are locked. The inventory has been filed upstairs."
+      ]
+    },
+    {
+      "id": "old_neil",
+      "point": [
+        101.565,
+        116.205
+      ],
+      "lines": [
+        "Old Neil stands by the supplies with his spectacles low on his nose."
+      ]
+    }
+  ],
+  "ambient_actors": [
+    {
+      "id": "OldNeil",
+      "point": [
+        101.565,
+        106.14
+      ],
+      "texture": "res://assets/sprites/blackthorn_cast.png",
+      "frames": [
+        [
+          96,
+          46,
+          48,
+          46
+        ]
+      ],
+      "scale": 0.49,
+      "footprint": [
+        8,
+        6
+      ],
+      "height_factor": 1.05
+    }
+  ],
+  "foreground": [
+    {
+      "id": "AlchemyBench",
+      "base_y": 634,
+      "pixels": [
+        [
+          63,
+          401
+        ],
+        [
+          93,
+          394
+        ],
+        [
+          174,
+          399
+        ],
+        [
+          179,
+          323
+        ],
+        [
+          214,
+          326
+        ],
+        [
+          228,
+          402
+        ],
+        [
+          444,
+          402
+        ],
+        [
+          453,
+          342
+        ],
+        [
+          550,
+          344
+        ],
+        [
+          568,
+          401
+        ],
+        [
+          701,
+          398
+        ],
+        [
+          712,
+          478
+        ],
+        [
+          705,
+          634
+        ],
+        [
+          63,
+          634
+        ]
+      ]
+    }
+  ]
+}

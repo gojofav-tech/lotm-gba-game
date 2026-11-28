@@ -1,0 +1,71 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/inspectable_room.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/maps/tussock_docks.png" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/player/klein_sleep.tscn" id="3"]
+[ext_resource type="Shader" path="res://assets/maps/interior_finish.gdshader" id="4"]
+[ext_resource type="Script" path="res://scripts/street_atmosphere.gd" id="5"]
+[ext_resource type="Shader" path="res://assets/maps/dock_water.gdshader" id="6"]
+[ext_resource type="Shader" path="res://assets/maps/dock_fog.gdshader" id="7"]
+[ext_resource type="PackedScene" path="res://scenes/props/dock_lantern.tscn" id="8"]
+
+[sub_resource type="ShaderMaterial" id="Finish"]
+shader = ExtResource("4")
+shader_parameter/light_pixelation = true
+shader_parameter/sample_grid = Vector2(960, 480)
+shader_parameter/edge_darkness = 0.09
+
+[sub_resource type="ShaderMaterial" id="DockWater"]
+shader = ExtResource("6")
+
+[sub_resource type="ShaderMaterial" id="DockFog"]
+shader = ExtResource("7")
+
+[node name="TussockDocks" type="Node2D"]
+script = ExtResource("1")
+layout_file = "res://data/maps/tussock_docks.json"
+
+[node name="RoomArt" type="Sprite2D" parent="."]
+material = SubResource("Finish")
+texture_filter = 1
+scale = Vector2(0.2705749718151071, 0.2705749718151071)
+texture = ExtResource("2")
+centered = false
+
+[node name="Player" parent="." instance=ExtResource("3")]
+collision_layer = 5
+collision_mask = 3
+position = Vector2(105, 119)
+
+[node name="Sprite2D" parent="Player" index="0"]
+scale = Vector2(0.49, 0.47775)
+position = Vector2(0, -5.733)
+
+[node name="Camera2D" parent="Player" index="2"]
+enabled = false
+
+[node name="RoomCamera" type="Camera2D" parent="."]
+position = Vector2(150, 100)
+zoom = Vector2(0.8, 0.8)
+
+[node name="StreetAtmosphere" type="Node2D" parent="."]
+script = ExtResource("5")
+daylight_tint = Color(0.87, 0.91, 0.97, 1)
+water_overlay = SubResource("DockWater")
+
+[node name="CraneLantern" parent="." instance=ExtResource("8")]
+position = Vector2(193.2, 73.9)
+phase = 0.2
+
+[node name="LoadingBayLantern" parent="." instance=ExtResource("8")]
+position = Vector2(453.8, 58.5)
+phase = 2.1
+
+[node name="RiverFog" type="ColorRect" parent="."]
+z_index = 450
+material = SubResource("DockFog")
+offset_right = 480.0
+offset_bottom = 240.0
+mouse_filter = 2
+
+[editable path="Player"]

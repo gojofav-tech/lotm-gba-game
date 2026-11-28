@@ -1,0 +1,874 @@
+{
+  "bounds": [
+    0,
+    0,
+    480,
+    240
+  ],
+  "follow_camera": true,
+  "camera_offset": [
+    0,
+    -15
+  ],
+  "examine_radius": 16,
+  "spawn": [
+    449,
+    172
+  ],
+  "spawns": {
+    "FromIronCross": [
+      449,
+      172
+    ],
+    "FromDaffodil": [
+      398,
+      24
+    ],
+    "FromLowerStreet": [
+      27,
+      172
+    ]
+  },
+  "solids": [
+    [
+      0,
+      0,
+      4,
+      240
+    ],
+    [
+      476,
+      0,
+      4,
+      240
+    ],
+    [
+      0,
+      0,
+      480,
+      3
+    ],
+    [
+      0,
+      237,
+      480,
+      3
+    ],
+    [
+      0,
+      0,
+      377.993,
+      93.078
+    ],
+    [
+      0,
+      93.078,
+      58.174,
+      37.61
+    ],
+    [
+      429.673,
+      0,
+      50.327,
+      129.064
+    ],
+    [
+      66.561,
+      94.16,
+      48.162,
+      42.21
+    ],
+    [
+      120.947,
+      93.078,
+      232.694,
+      36.257
+    ],
+    [
+      177.497,
+      139.617,
+      48.162,
+      8.929
+    ],
+    [
+      372.041,
+      212.131,
+      34.904,
+      9.47
+    ],
+    [
+      421.556,
+      216.46,
+      21.375,
+      6.223
+    ],
+    [
+      0,
+      221.06,
+      149.357,
+      18.94
+    ],
+    [
+      272.469,
+      223.495,
+      89.29,
+      16.505
+    ],
+    [
+      446.449,
+      219.166,
+      33.551,
+      20.834
+    ],
+    [
+      410.192,
+      219.436,
+      4.329,
+      2.706
+    ],
+    [
+      429.402,
+      115.536,
+      4.329,
+      2.706
+    ],
+    [
+      373.123,
+      58.444,
+      4.329,
+      2.706
+    ],
+    [
+      422.368,
+      60.609,
+      4.329,
+      2.706
+    ]
+  ],
+  "exits": [
+    {
+      "id": "to_iron_cross",
+      "point": [
+        465,
+        172
+      ],
+      "rect": [
+        465,
+        154,
+        6,
+        35
+      ],
+      "exit_direction": 1,
+      "arrow_rotation": 0,
+      "enabled": true,
+      "target_scene": "res://scenes/maps/iron_cross_street.tscn",
+      "target_spawn": "FromCircusSquare"
+    },
+    {
+      "id": "to_lower_street",
+      "point": [
+        15,
+        172
+      ],
+      "rect": [
+        9,
+        154,
+        6,
+        35
+      ],
+      "exit_direction": -1,
+      "arrow_rotation": 0,
+      "enabled": true,
+      "target_scene": "res://scenes/maps/lower_street.tscn",
+      "target_spawn": "FromCircusSquare"
+    },
+    {
+      "id": "to_daffodil",
+      "point": [
+        398,
+        13
+      ],
+      "rect": [
+        383,
+        8,
+        42,
+        7
+      ],
+      "exit_direction": 1,
+      "arrow_rotation": -90,
+      "enabled": true,
+      "target_scene": "res://scenes/maps/daffodil_street.tscn",
+      "target_spawn": "FromCircusSquare"
+    }
+  ],
+  "objects": [
+    {
+      "id": "circus_tent",
+      "point": [
+        240.812,
+        135.287
+      ],
+      "lines": [
+        "Someone has swept the canvas threshold. The aisles beyond are empty."
+      ]
+    },
+    {
+      "id": "circus_sign",
+      "point": [
+        201.037,
+        155.581
+      ],
+      "lines": [
+        "A painted board promises juggling, contortionists, and a last performance before the company moves on."
+      ]
+    },
+    {
+      "id": "fortune_teller",
+      "point": [
+        119.324,
+        149.628
+      ],
+      "lines": [
+        "The woman in the pointed hat holds a card face down beside the little lantern."
+      ]
+    },
+    {
+      "id": "circus_clown",
+      "point": [
+        257.317,
+        150.981
+      ],
+      "lines": [
+        "The silent clown holds out a flyer. His painted smile stays fixed."
+      ]
+    },
+    {
+      "id": "circus_carriage_stop",
+      "point": [
+        408.568,
+        191.026
+      ],
+      "lines": [
+        "The iron sign marks the public carriage stop. A bench waits beneath it."
+      ]
+    }
+  ],
+  "lamps": [
+    [
+      412.356,
+      219.977
+    ],
+    [
+      431.567,
+      116.888
+    ],
+    [
+      375.287,
+      59.797
+    ],
+    [
+      424.532,
+      62.503
+    ]
+  ],
+  "lit_windows": [
+    [
+      83.337,
+      118.782
+    ],
+    [
+      237.024,
+      91.184
+    ]
+  ],
+  "foreground": [
+    {
+      "id": "CircusSign",
+      "base_y": 548,
+      "pixels": [
+        [
+          654,
+          544
+        ],
+        [
+          654,
+          470
+        ],
+        [
+          670,
+          458
+        ],
+        [
+          704,
+          452
+        ],
+        [
+          731,
+          446
+        ],
+        [
+          764,
+          453
+        ],
+        [
+          782,
+          459
+        ],
+        [
+          815,
+          459
+        ],
+        [
+          834,
+          471
+        ],
+        [
+          834,
+          545
+        ],
+        [
+          821,
+          549
+        ],
+        [
+          815,
+          527
+        ],
+        [
+          673,
+          527
+        ],
+        [
+          668,
+          549
+        ]
+      ]
+    },
+    {
+      "id": "FortuneBooth",
+      "base_y": 503,
+      "pixels": [
+        [
+          244,
+          496
+        ],
+        [
+          259,
+          448
+        ],
+        [
+          264,
+          361
+        ],
+        [
+          309,
+          344
+        ],
+        [
+          339,
+          307
+        ],
+        [
+          360,
+          329
+        ],
+        [
+          399,
+          348
+        ],
+        [
+          416,
+          360
+        ],
+        [
+          415,
+          442
+        ],
+        [
+          431,
+          500
+        ],
+        [
+          416,
+          509
+        ],
+        [
+          394,
+          498
+        ],
+        [
+          261,
+          503
+        ]
+      ]
+    },
+    {
+      "id": "CircusStop",
+      "base_y": 821,
+      "pixels": [
+        [
+          1503,
+          819
+        ],
+        [
+          1509,
+          794
+        ],
+        [
+          1518,
+          759
+        ],
+        [
+          1518,
+          688
+        ],
+        [
+          1504,
+          642
+        ],
+        [
+          1509,
+          621
+        ],
+        [
+          1524,
+          602
+        ],
+        [
+          1535,
+          618
+        ],
+        [
+          1543,
+          637
+        ],
+        [
+          1531,
+          651
+        ],
+        [
+          1579,
+          636
+        ],
+        [
+          1609,
+          643
+        ],
+        [
+          1612,
+          653
+        ],
+        [
+          1601,
+          707
+        ],
+        [
+          1548,
+          708
+        ],
+        [
+          1544,
+          672
+        ],
+        [
+          1530,
+          679
+        ],
+        [
+          1531,
+          763
+        ],
+        [
+          1536,
+          807
+        ],
+        [
+          1542,
+          820
+        ]
+      ]
+    },
+    {
+      "id": "CircusBench",
+      "base_y": 817,
+      "pixels": [
+        [
+          1370,
+          813
+        ],
+        [
+          1374,
+          771
+        ],
+        [
+          1386,
+          757
+        ],
+        [
+          1389,
+          735
+        ],
+        [
+          1501,
+          735
+        ],
+        [
+          1501,
+          773
+        ],
+        [
+          1508,
+          789
+        ],
+        [
+          1505,
+          816
+        ],
+        [
+          1496,
+          819
+        ],
+        [
+          1492,
+          795
+        ],
+        [
+          1390,
+          795
+        ],
+        [
+          1384,
+          818
+        ]
+      ]
+    },
+    {
+      "id": "SideStreetLamp",
+      "base_y": 445,
+      "pixels": [
+        [
+          1580,
+          445
+        ],
+        [
+          1587,
+          435
+        ],
+        [
+          1587,
+          333
+        ],
+        [
+          1578,
+          303
+        ],
+        [
+          1581,
+          296
+        ],
+        [
+          1591,
+          284
+        ],
+        [
+          1598,
+          284
+        ],
+        [
+          1608,
+          296
+        ],
+        [
+          1610,
+          303
+        ],
+        [
+          1601,
+          333
+        ],
+        [
+          1601,
+          435
+        ],
+        [
+          1608,
+          445
+        ]
+      ]
+    }
+  ],
+  "ambient_actors": [
+    {
+      "id": "FortuneTeller",
+      "point": [
+        119.865,
+        140.428
+      ],
+      "texture": "res://assets/sprites/tingen_residents_v2.png",
+      "frames": [
+        [
+          0,
+          0,
+          48,
+          46
+        ]
+      ],
+      "scale": 0.49,
+      "footprint": [
+        9,
+        7
+      ],
+      "shadow": [
+        13,
+        6
+      ]
+    },
+    {
+      "id": "FlyerClown",
+      "point": [
+        260.293,
+        141.511
+      ],
+      "texture": "res://assets/sprites/tingen_residents_v2.png",
+      "frames": [
+        [
+          48,
+          0,
+          48,
+          46
+        ]
+      ],
+      "scale": 0.49,
+      "footprint": [
+        9,
+        7
+      ],
+      "shadow": [
+        13,
+        6
+      ]
+    },
+    {
+      "id": "CircusGirl",
+      "point": [
+        277.61,
+        148.275
+      ],
+      "texture": "res://assets/sprites/tingen_residents_v2.png",
+      "frames": [
+        [
+          96,
+          0,
+          48,
+          46
+        ]
+      ],
+      "scale": 0.48,
+      "footprint": [
+        7,
+        5
+      ],
+      "shadow": [
+        10,
+        5
+      ]
+    },
+    {
+      "id": "CircusBoy",
+      "point": [
+        301.421,
+        144.216
+      ],
+      "texture": "res://assets/sprites/tingen_residents_v2.png",
+      "frames": [
+        [
+          0,
+          46,
+          48,
+          46
+        ]
+      ],
+      "scale": 0.48,
+      "footprint": [
+        7,
+        5
+      ],
+      "shadow": [
+        10,
+        5
+      ],
+      "direction": -1
+    },
+    {
+      "id": "CircusOmnibus",
+      "point": [
+        530,
+        194
+      ],
+      "texture": "res://assets/sprites/west_borough_carriage.png",
+      "frames": [
+        [
+          0,
+          0,
+          96,
+          48
+        ],
+        [
+          96,
+          0,
+          96,
+          48
+        ],
+        [
+          192,
+          0,
+          96,
+          48
+        ]
+      ],
+      "scale": 0.67,
+      "footprint": [
+        63,
+        11
+      ],
+      "shadow": [
+        67,
+        8
+      ],
+      "speed": 17,
+      "route": [
+        -60,
+        555
+      ],
+      "direction": -1,
+      "art_direction": -1,
+      "wrap": true,
+      "frame_time": 0.19,
+      "stop": {
+        "x": 402,
+        "seconds": 2.6
+      },
+      "yield_after": 3.5,
+      "yield_lanes": [
+        169,
+        209
+      ]
+    },
+    {
+      "id": "HandbillReader",
+      "point": [
+        218,
+        158
+      ],
+      "texture": "res://assets/sprites/tingen_residents_v2.png",
+      "frames": [
+        [
+          48,
+          46,
+          48,
+          46
+        ]
+      ],
+      "scale": 0.49,
+      "footprint": [
+        8,
+        5
+      ],
+      "shadow": [
+        12,
+        6
+      ],
+      "direction": 1
+    },
+    {
+      "id": "PlumShawlSpectator",
+      "point": [
+        287,
+        156
+      ],
+      "texture": "res://assets/sprites/tingen_residents_v2.png",
+      "frames": [
+        [
+          96,
+          46,
+          48,
+          46
+        ]
+      ],
+      "scale": 0.49,
+      "footprint": [
+        8,
+        5
+      ],
+      "shadow": [
+        12,
+        6
+      ],
+      "direction": -1
+    },
+    {
+      "id": "TicketHolder",
+      "point": [
+        157,
+        143
+      ],
+      "texture": "res://assets/sprites/tingen_residents_v2.png",
+      "frames": [
+        [
+          0,
+          92,
+          48,
+          46
+        ]
+      ],
+      "scale": 0.49,
+      "footprint": [
+        8,
+        5
+      ],
+      "shadow": [
+        12,
+        6
+      ],
+      "direction": 1
+    }
+  ],
+  "litter": [
+    [
+      122.3,
+      145.84,
+      "paper"
+    ],
+    [
+      228.095,
+      150.981,
+      "paper"
+    ],
+    [
+      300.609,
+      160.451,
+      "paper"
+    ],
+    [
+      365.276,
+      206.178,
+      "leaves"
+    ]
+  ],
+  "wet_reflections": [
+    [
+      407.215,
+      219.707,
+      12.446,
+      5.141,
+      "e6b57f47"
+    ],
+    [
+      426.156,
+      118.241,
+      9.2,
+      4.329,
+      "e6b57f30"
+    ]
+  ]
+}

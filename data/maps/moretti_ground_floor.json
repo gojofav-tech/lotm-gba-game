@@ -1,0 +1,112 @@
+{
+  "bounds": [
+    0,
+    0,
+    240,
+    160
+  ],
+  "spawn": [
+    80,
+    116
+  ],
+  "spawns": {
+    "FromUpstairs": [
+      80,
+      116
+    ],
+    "FromStreet": [
+      207,
+      113
+    ]
+  },
+  "examine_radius": 15,
+  "solids": [
+    [
+      0,
+      0,
+      196,
+      91
+    ],
+    [
+      196,
+      0,
+      22,
+      78
+    ],
+    [
+      218,
+      0,
+      22,
+      91
+    ],
+    [
+      0,
+      0,
+      7,
+      160
+    ],
+    [
+      233,
+      0,
+      7,
+      160
+    ],
+    [
+      0,
+      128,
+      240,
+      32
+    ],
+    [
+      7,
+      107,
+      26,
+      21
+    ],
+    [
+      40,
+      91,
+      23,
+      17
+    ]
+  ],
+  "objects": [],
+  "exits": [
+    {
+      "id": "upstairs_exit",
+      "point": [
+        52,
+        117
+      ],
+      "rect": [
+        45,
+        113.8,
+        14,
+        2.2
+      ],
+      "exit_direction": 1,
+      "enabled": true,
+      "target_scene": "res://scenes/maps/moretti_corridor.tscn",
+      "target_spawn": "FromDownstairs",
+      "arrow_rotation": -90
+    },
+    {
+      "id": "street_exit",
+      "point": [
+        207,
+        99
+      ],
+      "rect": [
+        201,
+        84,
+        12,
+        4
+      ],
+      "exit_direction": 1,
+      "arrow_rotation": -90,
+      "enabled": true,
+      "target_scene": "res://scenes/maps/iron_cross_street.tscn",
+      "target_spawn": "FromApartment"
+    }
+  ]
+}

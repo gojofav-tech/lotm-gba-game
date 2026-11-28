@@ -1,0 +1,34 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/inspectable_room.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/maps/moretti_corridor_v3.png" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/player/klein_sleep.tscn" id="3"]
+[ext_resource type="Script" path="res://scripts/art_comparison.gd" id="4"]
+[ext_resource type="Shader" path="res://assets/maps/corridor_pixelation.gdshader" id="5"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_pixelation"]
+shader = ExtResource("5")
+
+[node name="MorettiCorridor" type="Node2D"]
+script = ExtResource("1")
+layout_file = "res://data/maps/moretti_corridor.json"
+
+[node name="CorridorArt" type="Sprite2D" parent="."]
+material = SubResource("ShaderMaterial_pixelation")
+script = ExtResource("4")
+texture_filter = 1
+scale = Vector2(0.22099448, 0.22099448)
+texture = ExtResource("2")
+centered = false
+
+[node name="Player" parent="." instance=ExtResource("3")]
+position = Vector2(430, 116)
+modulate = Color(0.90, 0.81, 0.78, 1)
+
+[node name="Camera2D" parent="Player" index="2"]
+enabled = false
+
+[node name="RoomCamera" type="Camera2D" parent="."]
+position = Vector2(360, 80)
+
+[editable path="Player"]

@@ -1,0 +1,48 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/inspectable_room.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/maps/west_district_poorhouse.png" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/player/klein_sleep.tscn" id="3"]
+[ext_resource type="Shader" path="res://assets/maps/interior_finish.gdshader" id="4"]
+[ext_resource type="Script" path="res://scripts/street_atmosphere.gd" id="5"]
+
+[sub_resource type="ShaderMaterial" id="Finish"]
+shader = ExtResource("4")
+shader_parameter/light_pixelation = true
+shader_parameter/sample_grid = Vector2(960, 480)
+shader_parameter/edge_darkness = 0.0
+
+[node name="WestDistrictPoorhouse" type="Node2D"]
+script = ExtResource("1")
+layout_file = "res://data/maps/west_district_poorhouse.json"
+
+[node name="RoomArt" type="Sprite2D" parent="."]
+material = SubResource("Finish")
+texture_filter = 1
+scale = Vector2(0.2705749718151071, 0.2705749718151071)
+texture = ExtResource("2")
+centered = false
+
+[node name="Player" parent="." instance=ExtResource("3")]
+collision_layer = 5
+collision_mask = 3
+position = Vector2(448, 188)
+
+[node name="Sprite2D" parent="Player" index="0"]
+scale = Vector2(0.49, 0.47775)
+position = Vector2(0, -5.733)
+
+[node name="Camera2D" parent="Player" index="2"]
+enabled = false
+
+[node name="RoomCamera" type="Camera2D" parent="."]
+position = Vector2(240, 143)
+zoom = Vector2(0.88, 0.88)
+
+[node name="StreetAtmosphere" type="Node2D" parent="."]
+script = ExtResource("5")
+night_blend = 0.19
+daylight_tint = Color(0.88, 0.88, 0.9, 1)
+low_haze = 0.24
+
+[editable path="Player"]

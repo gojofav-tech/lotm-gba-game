@@ -1,0 +1,41 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/inspectable_room.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/maps/blackthorn_office.png" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/player/klein_sleep.tscn" id="3"]
+[ext_resource type="Shader" path="res://assets/maps/interior_finish.gdshader" id="4"]
+
+[sub_resource type="ShaderMaterial" id="RoomFinish"]
+shader = ExtResource("4")
+shader_parameter/light_pixelation = true
+shader_parameter/sample_grid = Vector2(960, 480)
+shader_parameter/edge_darkness = 0.08
+
+[node name="BlackthornOffice" type="Node2D"]
+script = ExtResource("1")
+layout_file = "res://data/maps/blackthorn_office.json"
+
+[node name="RoomArt" type="Sprite2D" parent="."]
+texture_filter = 1
+material = SubResource("RoomFinish")
+scale = Vector2(0.24758, 0.24758)
+texture = ExtResource("2")
+centered = false
+
+[node name="Player" parent="." instance=ExtResource("3")]
+collision_layer = 5
+collision_mask = 3
+position = Vector2(118.035, 185.745)
+
+[node name="Sprite2D" parent="Player" index="0"]
+position = Vector2(0, -7.05)
+scale = Vector2(0.5, 0.525)
+
+[node name="Camera2D" parent="Player" index="2"]
+enabled = false
+
+[node name="RoomCamera" type="Camera2D" parent="."]
+position = Vector2(136.335, 89.67)
+zoom = Vector2(0.83, 0.83)
+
+[editable path="Player"]

@@ -1,0 +1,384 @@
+{
+  "bounds": [
+    56,
+    0,
+    128,
+    256
+  ],
+  "spawn": [
+    120,
+    227
+  ],
+  "spawns": {
+    "FromZouteland": [
+      120,
+      227
+    ],
+    "FromCathedral": [
+      120,
+      41
+    ]
+  },
+  "follow_camera": true,
+  "examine_radius": 15,
+  "solids": [
+    [
+      56,
+      0,
+      128,
+      7
+    ],
+    [
+      56,
+      254,
+      128,
+      2
+    ]
+  ],
+  "solid_polygons": [
+    [
+      [
+        56,
+        0
+      ],
+      [
+        109.68,
+        0
+      ],
+      [
+        109.68,
+        22.51
+      ],
+      [
+        103.04,
+        33.77
+      ],
+      [
+        102.9,
+        66.96
+      ],
+      [
+        101.89,
+        125.55
+      ],
+      [
+        97.99,
+        160.9
+      ],
+      [
+        95.11,
+        196.26
+      ],
+      [
+        89.62,
+        221.51
+      ],
+      [
+        86.45,
+        256
+      ],
+      [
+        56,
+        256
+      ]
+    ],
+    [
+      [
+        184,
+        0
+      ],
+      [
+        130.32,
+        0
+      ],
+      [
+        130.32,
+        24.1
+      ],
+      [
+        135.8,
+        33.19
+      ],
+      [
+        136.38,
+        80.96
+      ],
+      [
+        136.52,
+        103.9
+      ],
+      [
+        138.11,
+        146.47
+      ],
+      [
+        141.72,
+        181.83
+      ],
+      [
+        143.16,
+        213.57
+      ],
+      [
+        146.05,
+        256
+      ],
+      [
+        184,
+        256
+      ]
+    ]
+  ],
+  "objects": [
+    {
+      "id": "blackthorn_back_door",
+      "point": [
+        132,
+        131
+      ],
+      "lines": [
+        "An iron band runs across Blackthorn’s back door. The handle is cold and still."
+      ]
+    },
+    {
+      "id": "evernight_carving",
+      "point": [
+        107,
+        143
+      ],
+      "lines": [
+        "A crescent and three small stars are carved into the rain-darkened stone."
+      ]
+    },
+    {
+      "id": "wilkell_hatboxes",
+      "point": [
+        134,
+        177
+      ],
+      "lines": [
+        "The damp hatboxes still carry Wilkell’s gold stamp."
+      ]
+    }
+  ],
+  "exits": [
+    {
+      "id": "to_red_moonlight",
+      "point": [
+        120,
+        26
+      ],
+      "rect": [
+        115,
+        21,
+        10,
+        5
+      ],
+      "exit_direction": 1,
+      "arrow_rotation": -90,
+      "enabled": true,
+      "target_scene": "res://scenes/maps/red_moonlight_street.tscn",
+      "target_spawn": "FromCathedralPassage"
+    },
+    {
+      "id": "to_zouteland",
+      "point": [
+        120,
+        244
+      ],
+      "rect": [
+        111,
+        246,
+        18,
+        4
+      ],
+      "exit_direction": 1,
+      "arrow_rotation": 90,
+      "enabled": true,
+      "target_scene": "res://scenes/maps/zouteland_street.tscn",
+      "target_spawn": "FromCathedralPassage"
+    }
+  ],
+  "foreground": [
+    {
+      "id": "CathedralArch",
+      "base_y": 151,
+      "pixels": [
+        [
+          328,
+          149
+        ],
+        [
+          328,
+          52
+        ],
+        [
+          344,
+          49
+        ],
+        [
+          345,
+          32
+        ],
+        [
+          375,
+          56
+        ],
+        [
+          403,
+          29
+        ],
+        [
+          445,
+          5
+        ],
+        [
+          482,
+          26
+        ],
+        [
+          518,
+          55
+        ],
+        [
+          537,
+          24
+        ],
+        [
+          549,
+          49
+        ],
+        [
+          560,
+          54
+        ],
+        [
+          560,
+          149
+        ],
+        [
+          518,
+          149
+        ],
+        [
+          515,
+          128
+        ],
+        [
+          508,
+          109
+        ],
+        [
+          496,
+          95
+        ],
+        [
+          477,
+          84
+        ],
+        [
+          458,
+          79
+        ],
+        [
+          439,
+          77
+        ],
+        [
+          419,
+          80
+        ],
+        [
+          396,
+          91
+        ],
+        [
+          378,
+          111
+        ],
+        [
+          370,
+          132
+        ],
+        [
+          369,
+          149
+        ]
+      ]
+    }
+  ],
+  "flickering_lamp": [
+    139,
+    103
+  ],
+  "litter": [
+    [
+      107,
+      91,
+      "coal"
+    ],
+    [
+      104,
+      149,
+      "leaves"
+    ],
+    [
+      138,
+      161,
+      "paper"
+    ],
+    [
+      103,
+      198,
+      "coal"
+    ],
+    [
+      137,
+      213,
+      "leaves"
+    ],
+    [
+      99,
+      227,
+      "paper"
+    ]
+  ],
+  "wet_reflections": [
+    [
+      123,
+      109,
+      15,
+      24,
+      "e6b57f57"
+    ],
+    [
+      101,
+      83,
+      9,
+      20,
+      "df667346"
+    ],
+    [
+      100,
+      123,
+      12,
+      16,
+      "df667346"
+    ],
+    [
+      123,
+      195,
+      16,
+      16,
+      "e6b57f57"
+    ],
+    [
+      100,
+      184,
+      11,
+      10,
+      "df667346"
+    ]
+  ],
+  "vertical_dust": true
+}

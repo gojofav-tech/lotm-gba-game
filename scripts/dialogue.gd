@@ -2,11 +2,20 @@ extends CanvasLayer
 
 signal finished
 
-const PANEL_W := 224.0
-const PANEL_H := 54.0
+const PANEL_W := 204.0
+const PANEL_H := 44.0
+const DIALOGUE_FONT = preload("res://assets/fonts/dialogue_serif.tres")
 const CHARS_PER_SECOND := 45.0
 
 const THEMES := {
+	&"object": {
+		"bg": Color(0.96, 0.94, 0.88, 0.70),
+		"edge": Color(0.70, 0.62, 0.44),
+		"inner": Color(0.82, 0.77, 0.65, 0.65),
+		"text": Color(0.14, 0.11, 0.13),
+		"tab": Color(0.96, 0.94, 0.88, 0.70),
+		"tab_text": Color(0.14, 0.11, 0.13),
+	},
 	&"tingen": {
 		"bg": Color(0.043, 0.047, 0.078, 0.94),
 		"edge": Color(0.78, 0.62, 0.30),
@@ -77,8 +86,9 @@ func _ready() -> void:
 	_text.scroll_active = false
 	_text.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	_text.mouse_filter = Control.MOUSE_FILTER_IGNORE
-	_text.position = Vector2(8.0, 6.0)
-	_text.size = Vector2(PANEL_W - 16.0, PANEL_H - 12.0)
+	_text.position = Vector2(8.0, 4.0)
+	_text.size = Vector2(PANEL_W - 16.0, PANEL_H - 8.0)
+	_text.add_theme_font_override("normal_font", DIALOGUE_FONT)
 	_text.add_theme_font_size_override("normal_font_size", 9)
 	_panel.add_child(_text)
 
@@ -99,7 +109,8 @@ func _ready() -> void:
 	_name_label.set_anchors_preset(Control.PRESET_FULL_RECT)
 	_name_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	_name_label.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
-	_name_label.add_theme_font_size_override("font_size", 8)
+	_name_label.add_theme_font_override("font", DIALOGUE_FONT)
+	_name_label.add_theme_font_size_override("font_size", 9)
 	_tab.add_child(_name_label)
 
 	_apply_theme(&"tingen")

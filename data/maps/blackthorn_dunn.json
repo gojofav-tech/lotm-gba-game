@@ -1,0 +1,245 @@
+{
+  "bounds": [
+    0,
+    0,
+    161.04,
+    161.04
+  ],
+  "spawn": [
+    80.52,
+    134.505
+  ],
+  "spawns": {
+    "FromOffice": [
+      80.52,
+      134.505
+    ]
+  },
+  "examine_radius": 14,
+  "solids": [
+    [
+      0,
+      0,
+      161.04,
+      64.05
+    ],
+    [
+      0,
+      0,
+      4.575,
+      161.04
+    ],
+    [
+      156.465,
+      0,
+      4.575,
+      161.04
+    ],
+    [
+      0,
+      155.55,
+      161.04,
+      5.49
+    ],
+    [
+      11.895,
+      62.22,
+      32.025,
+      10.98
+    ],
+    [
+      46.665,
+      64.965,
+      67.71,
+      21.045
+    ],
+    [
+      113.46,
+      78.69,
+      19.215,
+      17.385
+    ],
+    [
+      139.995,
+      62.22,
+      11.895,
+      10.98
+    ]
+  ],
+  "exits": [
+    {
+      "id": "to_staff_office",
+      "point": [
+        80.52,
+        149.145
+      ],
+      "rect": [
+        67.71,
+        149.145,
+        25.62,
+        6.405
+      ],
+      "exit_direction": 1,
+      "arrow_rotation": 90,
+      "enabled": true,
+      "target_scene": "res://scenes/maps/blackthorn_office.tscn",
+      "target_spawn": "FromDunn"
+    }
+  ],
+  "objects": [
+    {
+      "id": "lower_stair_key",
+      "point": [
+        60.39,
+        91.5
+      ],
+      "lines": [
+        "You take the brass lower-stair key clipped inside Dunn’s case ledger."
+      ],
+      "grants_key": "blackthorn_lower_stair",
+      "collected_lines": [
+        "The clip where Dunn keeps the spare key is empty. The key is already with you."
+      ]
+    },
+    {
+      "id": "dunn_desk",
+      "point": [
+        98.82,
+        91.5
+      ],
+      "lines": [
+        "A pipe rests beside Dunn’s papers. The blotter carries a few old ink stains."
+      ]
+    },
+    {
+      "id": "dunn_smith",
+      "point": [
+        25.62,
+        95.16
+      ],
+      "lines": [
+        "Captain Dunn Smith stands beside the filing drawers."
+      ]
+    },
+    {
+      "id": "case_files",
+      "point": [
+        41.175,
+        78.69
+      ],
+      "lines": [
+        "The brass labels on the filing drawers are arranged by date."
+      ]
+    }
+  ],
+  "ambient_actors": [
+    {
+      "id": "DunnSmith",
+      "point": [
+        27.45,
+        86.01
+      ],
+      "texture": "res://assets/sprites/blackthorn_cast.png",
+      "frames": [
+        [
+          48,
+          46,
+          48,
+          46
+        ]
+      ],
+      "scale": 0.5,
+      "footprint": [
+        8,
+        6
+      ],
+      "height_factor": 1.05
+    }
+  ],
+  "foreground": [
+    {
+      "id": "DunnDesk",
+      "base_y": 665,
+      "pixels": [
+        [
+          364,
+          420
+        ],
+        [
+          378,
+          408
+        ],
+        [
+          399,
+          397
+        ],
+        [
+          498,
+          397
+        ],
+        [
+          499,
+          412
+        ],
+        [
+          878,
+          412
+        ],
+        [
+          891,
+          543
+        ],
+        [
+          881,
+          666
+        ],
+        [
+          368,
+          666
+        ]
+      ]
+    },
+    {
+      "id": "VisitorChair",
+      "base_y": 750,
+      "pixels": [
+        [
+          878,
+          643
+        ],
+        [
+          954,
+          610
+        ],
+        [
+          963,
+          551
+        ],
+        [
+          1029,
+          524
+        ],
+        [
+          1037,
+          540
+        ],
+        [
+          1035,
+          631
+        ],
+        [
+          1029,
+          720
+        ],
+        [
+          972,
+          751
+        ],
+        [
+          879,
+          727
+        ]
+      ]
+    }
+  ]
+}

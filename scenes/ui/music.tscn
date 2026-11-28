@@ -1,0 +1,9 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/music.gd" id="1"]
+[ext_resource type="AudioStreamMP3" path="res://assets/audio/main_theme.mp3" id="2"]
+
+[node name="Music" type="AudioStreamPlayer"]
+script = ExtResource("1")
+stream = ExtResource("2")
+volume_db = -12.0

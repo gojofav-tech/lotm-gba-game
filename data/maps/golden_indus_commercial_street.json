@@ -1,0 +1,518 @@
+{
+  "bounds": [
+    0,
+    0,
+    480,
+    240
+  ],
+  "spawn": [
+    256,
+    174
+  ],
+  "spawns": {
+    "FromMunicipalSquare": [
+      256,
+      174
+    ]
+  },
+  "follow_camera": true,
+  "camera_offset": [
+    0,
+    -68
+  ],
+  "examine_radius": 16,
+  "solids": [
+    [
+      0,
+      0,
+      4,
+      240
+    ],
+    [
+      476,
+      0,
+      4,
+      240
+    ],
+    [
+      0,
+      237,
+      480,
+      3
+    ],
+    [
+      245,
+      0,
+      23,
+      101
+    ],
+    [
+      95.6,
+      170.5,
+      6.2,
+      3
+    ],
+    [
+      402.4,
+      170.5,
+      6.7,
+      3
+    ]
+  ],
+  "solid_polygons": [
+    [
+      [
+        0,
+        0
+      ],
+      [
+        250.552,
+        0
+      ],
+      [
+        248.929,
+        98.219
+      ],
+      [
+        247.035,
+        109.853
+      ],
+      [
+        244.059,
+        128.253
+      ],
+      [
+        239.729,
+        157.745
+      ],
+      [
+        213.213,
+        157.745
+      ],
+      [
+        213.213,
+        159.639
+      ],
+      [
+        121.759,
+        159.639
+      ],
+      [
+        121.759,
+        157.745
+      ],
+      [
+        0,
+        157.745
+      ]
+    ],
+    [
+      [
+        263.811,
+        0
+      ],
+      [
+        480,
+        0
+      ],
+      [
+        480,
+        157.745
+      ],
+      [
+        459.977,
+        157.745
+      ],
+      [
+        459.977,
+        159.098
+      ],
+      [
+        426.156,
+        159.098
+      ],
+      [
+        426.156,
+        157.745
+      ],
+      [
+        276.798,
+        157.745
+      ],
+      [
+        271.928,
+        137.182
+      ],
+      [
+        267.869,
+        118.512
+      ],
+      [
+        264.622,
+        104.171
+      ],
+      [
+        262.728,
+        94.431
+      ]
+    ]
+  ],
+  "foreground": [
+    {
+      "id": "LibraryLamp",
+      "base_y": 641,
+      "pixels": [
+        [
+          347,
+          451
+        ],
+        [
+          361,
+          440
+        ],
+        [
+          363,
+          425
+        ],
+        [
+          368,
+          438
+        ],
+        [
+          385,
+          451
+        ],
+        [
+          382,
+          463
+        ],
+        [
+          375,
+          479
+        ],
+        [
+          371,
+          486
+        ],
+        [
+          371,
+          611
+        ],
+        [
+          380,
+          633
+        ],
+        [
+          384,
+          640
+        ],
+        [
+          345,
+          640
+        ],
+        [
+          348,
+          627
+        ],
+        [
+          355,
+          611
+        ],
+        [
+          355,
+          486
+        ],
+        [
+          345,
+          460
+        ]
+      ]
+    },
+    {
+      "id": "HarrodsLamp",
+      "base_y": 642,
+      "pixels": [
+        [
+          1484,
+          449
+        ],
+        [
+          1496,
+          439
+        ],
+        [
+          1500,
+          424
+        ],
+        [
+          1506,
+          438
+        ],
+        [
+          1519,
+          450
+        ],
+        [
+          1516,
+          463
+        ],
+        [
+          1509,
+          479
+        ],
+        [
+          1506,
+          486
+        ],
+        [
+          1507,
+          613
+        ],
+        [
+          1516,
+          634
+        ],
+        [
+          1519,
+          640
+        ],
+        [
+          1480,
+          640
+        ],
+        [
+          1484,
+          628
+        ],
+        [
+          1490,
+          612
+        ],
+        [
+          1492,
+          486
+        ],
+        [
+          1481,
+          460
+        ]
+      ]
+    }
+  ],
+  "exits": [
+    {
+      "id": "to_municipal_square",
+      "point": [
+        256,
+        105
+      ],
+      "rect": [
+        250,
+        104,
+        12,
+        6
+      ],
+      "exit_direction": 1,
+      "arrow_rotation": -90,
+      "enabled": true,
+      "target_scene": "res://scenes/maps/municipal_square.tscn",
+      "target_spawn": "FromCommercialStreet"
+    }
+  ],
+  "objects": [
+    {
+      "id": "backlund_bank",
+      "point": [
+        48,
+        165
+      ],
+      "lines": [
+        "A brass plate on the iron doors reads ‘Backlund Bank, Tingen Branch.’ The lower windows are protected by iron bars."
+      ]
+    },
+    {
+      "id": "deweyville_library",
+      "point": [
+        166,
+        165
+      ],
+      "lines": [
+        "A plaque above the oak doors bears Sir Deweyville’s name. A notice lists the reading room’s holdings.",
+        "The Tingen Collection includes street plans, council minutes, and bound copies of the Tingen Morning Post."
+      ]
+    },
+    {
+      "id": "harrods",
+      "point": [
+        341,
+        165
+      ],
+      "lines": [
+        "Under the striped awning, tailored coats and velvet hats stand beside trays of jewelry. The brass handles have been freshly polished."
+      ]
+    },
+    {
+      "id": "tingen_police_hq",
+      "point": [
+        444,
+        174
+      ],
+      "lines": [
+        "Two blue lamps mark the public entrance to Tingen Police Headquarters. Uniformed constables stand watch on either side."
+      ]
+    }
+  ],
+  "ambient_actors": [
+    {
+      "id": "BankMerchant",
+      "point": [
+        62,
+        197
+      ],
+      "texture": "res://assets/sprites/golden_indus_residents.png",
+      "frames": [
+        [
+          0,
+          0,
+          48,
+          46
+        ],
+        [
+          48,
+          0,
+          48,
+          46
+        ],
+        [
+          96,
+          0,
+          48,
+          46
+        ]
+      ],
+      "scale": 0.49,
+      "footprint": [
+        9,
+        7
+      ],
+      "shadow": [
+        12,
+        5
+      ],
+      "speed": 11,
+      "route": [
+        28,
+        104
+      ],
+      "idle_frame": 1,
+      "frame_time": 0.17,
+      "bypass": true
+    },
+    {
+      "id": "HarrodsShopper",
+      "point": [
+        348,
+        195
+      ],
+      "texture": "res://assets/sprites/golden_indus_residents.png",
+      "frames": [
+        [
+          0,
+          46,
+          48,
+          46
+        ],
+        [
+          48,
+          46,
+          48,
+          46
+        ],
+        [
+          96,
+          46,
+          48,
+          46
+        ]
+      ],
+      "scale": 0.49,
+      "footprint": [
+        9,
+        7
+      ],
+      "shadow": [
+        12,
+        5
+      ],
+      "speed": 9,
+      "route": [
+        295,
+        379
+      ],
+      "idle_frame": 1,
+      "frame_time": 0.18,
+      "bypass": true,
+      "direction": -1
+    },
+    {
+      "id": "PoliceWestConstable",
+      "point": [
+        421,
+        167
+      ],
+      "texture": "res://assets/sprites/golden_indus_residents.png",
+      "frames": [
+        [
+          0,
+          138,
+          48,
+          46
+        ]
+      ],
+      "scale": 0.49,
+      "footprint": [
+        9,
+        7
+      ],
+      "shadow": [
+        12,
+        5
+      ]
+    },
+    {
+      "id": "PoliceEastConstable",
+      "point": [
+        467,
+        167
+      ],
+      "texture": "res://assets/sprites/golden_indus_residents.png",
+      "frames": [
+        [
+          48,
+          138,
+          48,
+          46
+        ]
+      ],
+      "scale": 0.49,
+      "footprint": [
+        9,
+        7
+      ],
+      "shadow": [
+        12,
+        5
+      ]
+    }
+  ],
+  "lamps": [
+    [
+      98.5,
+      130
+    ],
+    [
+      405.9,
+      130
+    ]
+  ]
+}

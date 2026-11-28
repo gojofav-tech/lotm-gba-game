@@ -1,0 +1,49 @@
+[gd_scene format=4 uid="uid://rm5e3jesdghj"]
+
+[ext_resource type="Script" uid="uid://bnvuvy2dc8lpa" path="res://scripts/inspectable_room.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bv0o7kfavdxmq" path="res://assets/maps/klein_room_v4.png" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/player/klein_sleep.tscn" id="3"]
+[ext_resource type="Shader" uid="uid://vfpbvrme3s70" path="res://assets/maps/interior_finish.gdshader" id="4"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_edges"]
+shader = ExtResource("4")
+shader_parameter/light_pixelation = true
+shader_parameter/sample_grid = Vector2(480, 320)
+shader_parameter/detail_region = Vector4(-1, -1, -1, -1)
+shader_parameter/detail_grid = Vector2(680, 340)
+shader_parameter/edge_darkness = 0.18
+shader_parameter/light_center = Vector2(0.5, 0.5)
+shader_parameter/preserve_desk_and_chair = true
+shader_parameter/ambient_dimming = 0.0
+shader_parameter/distant_desaturation = 0.0
+shader_parameter/wind_canopy_count = 0
+shader_parameter/wind_canopies = PackedVector4Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+
+[node name="KleinHome" type="Node2D" unique_id=1290701058]
+script = ExtResource("1")
+layout_file = "res://data/maps/klein_home.json"
+
+[node name="RoomArt" type="Sprite2D" parent="." unique_id=83820680]
+texture_filter = 1
+material = SubResource("ShaderMaterial_edges")
+position = Vector2(6, 4)
+scale = Vector2(0.1484375, 0.1484375)
+texture = ExtResource("2")
+centered = false
+
+[node name="Player" parent="." unique_id=1660517679 instance=ExtResource("3")]
+modulate = Color(0.87, 0.72, 0.76, 1)
+position = Vector2(118.1, 103.75)
+
+[node name="Sprite2D" parent="Player" index="0" unique_id=1053058443]
+position = Vector2(0, -6.48)
+scale = Vector2(0.54, 0.54)
+
+[node name="Camera2D" parent="Player" index="2" unique_id=36571286]
+position = Vector2(0, -12)
+enabled = false
+
+[node name="RoomCamera" type="Camera2D" parent="." unique_id=1402468474]
+position = Vector2(120, 80)
+
+[editable path="Player"]

@@ -1,0 +1,552 @@
+{
+  "bounds": [
+    0,
+    0,
+    480,
+    240
+  ],
+  "follow_camera": true,
+  "camera_offset": [
+    0,
+    -15
+  ],
+  "examine_radius": 16,
+  "spawn": [
+    444,
+    164
+  ],
+  "spawns": {
+    "FromCircusSquare": [
+      444,
+      164
+    ],
+    "FromPoorhouse": [
+      28,
+      164
+    ]
+  },
+  "solids": [
+    [
+      0,
+      0,
+      4,
+      240
+    ],
+    [
+      476,
+      0,
+      4,
+      240
+    ],
+    [
+      0,
+      0,
+      480,
+      3
+    ],
+    [
+      0,
+      237,
+      480,
+      3
+    ],
+    [
+      0,
+      185.614,
+      480,
+      54.386
+    ],
+    [
+      57.362,
+      0,
+      27.599,
+      90.101
+    ],
+    [
+      395.039,
+      0,
+      31.928,
+      93.348
+    ],
+    [
+      330.643,
+      139.617,
+      21.375,
+      8.388
+    ],
+    [
+      88.749,
+      118.782,
+      47.621,
+      18.129
+    ]
+  ],
+  "solid_polygons": [
+    [
+      [
+        0,
+        0
+      ],
+      [
+        56.009,
+        0
+      ],
+      [
+        59.256,
+        74.949
+      ],
+      [
+        57.632,
+        99.842
+      ],
+      [
+        54.656,
+        122.841
+      ],
+      [
+        51.68,
+        136.099
+      ],
+      [
+        0,
+        136.099
+      ]
+    ],
+    [
+      [
+        87.125,
+        0
+      ],
+      [
+        392.334,
+        0
+      ],
+      [
+        395.31,
+        92.537
+      ],
+      [
+        393.957,
+        128.523
+      ],
+      [
+        385.569,
+        133.935
+      ],
+      [
+        300.068,
+        133.935
+      ],
+      [
+        288.974,
+        135.287
+      ],
+      [
+        88.478,
+        135.287
+      ],
+      [
+        80.902,
+        119.053
+      ],
+      [
+        80.361,
+        97.407
+      ],
+      [
+        85.772,
+        80.902
+      ]
+    ],
+    [
+      [
+        426.426,
+        0
+      ],
+      [
+        480,
+        0
+      ],
+      [
+        480,
+        136.37
+      ],
+      [
+        430.755,
+        135.558
+      ],
+      [
+        426.697,
+        125.817
+      ],
+      [
+        423.991,
+        110.395
+      ],
+      [
+        423.45,
+        86.855
+      ]
+    ]
+  ],
+  "exits": [
+    {
+      "id": "to_circus_square",
+      "point": [
+        465,
+        164
+      ],
+      "rect": [
+        465,
+        146,
+        6,
+        32
+      ],
+      "exit_direction": 1,
+      "arrow_rotation": 0,
+      "enabled": true,
+      "target_scene": "res://scenes/maps/circus_square.tscn",
+      "target_spawn": "FromLowerStreet"
+    },
+    {
+      "id": "to_poorhouse",
+      "point": [
+        15,
+        164
+      ],
+      "rect": [
+        9,
+        146,
+        6,
+        32
+      ],
+      "exit_direction": -1,
+      "arrow_rotation": 0,
+      "enabled": true,
+      "target_scene": "res://scenes/maps/west_district_poorhouse.tscn",
+      "target_spawn": "FromLowerStreet"
+    }
+  ],
+  "objects": [
+    {
+      "id": "pawnshop",
+      "point": [
+        174.25,
+        144.758
+      ],
+      "lines": [
+        "Behind the pawnshop grille sits a rag doll with one button eye. Its tag has been turned to the wall."
+      ]
+    },
+    {
+      "id": "secondhand_stall",
+      "point": [
+        258.129,
+        144.487
+      ],
+      "lines": [
+        "A few unpaired cups and scorched kettles are laid out beneath the mended awning."
+      ]
+    },
+    {
+      "id": "water_pump",
+      "point": [
+        338.219,
+        155.581
+      ],
+      "lines": [
+        "The pump handle is orange with rust. A dented bucket sits in the mud."
+      ]
+    },
+    {
+      "id": "blocked_alley",
+      "point": [
+        411.815,
+        107.418
+      ],
+      "lines": [
+        "Planks are wedged between the leaning walls. The lane ends here."
+      ]
+    },
+    {
+      "id": "back_alley",
+      "point": [
+        69.808,
+        100.924
+      ],
+      "lines": [
+        "The air in this dead end smells of wet wood and coal."
+      ]
+    }
+  ],
+  "lamps": [
+    [
+      153.687,
+      135.558
+    ],
+    [
+      446.178,
+      136.911
+    ]
+  ],
+  "lit_windows": [
+    [
+      217.272,
+      108.23
+    ]
+  ],
+  "foreground": [
+    {
+      "id": "LowerStreetPump",
+      "base_y": 542,
+      "pixels": [
+        [
+          1202,
+          538
+        ],
+        [
+          1206,
+          525
+        ],
+        [
+          1229,
+          514
+        ],
+        [
+          1236,
+          461
+        ],
+        [
+          1229,
+          456
+        ],
+        [
+          1210,
+          457
+        ],
+        [
+          1202,
+          454
+        ],
+        [
+          1204,
+          438
+        ],
+        [
+          1234,
+          433
+        ],
+        [
+          1235,
+          402
+        ],
+        [
+          1245,
+          389
+        ],
+        [
+          1262,
+          394
+        ],
+        [
+          1272,
+          412
+        ],
+        [
+          1279,
+          444
+        ],
+        [
+          1307,
+          471
+        ],
+        [
+          1302,
+          484
+        ],
+        [
+          1292,
+          477
+        ],
+        [
+          1277,
+          462
+        ],
+        [
+          1265,
+          444
+        ],
+        [
+          1259,
+          494
+        ],
+        [
+          1262,
+          516
+        ],
+        [
+          1280,
+          521
+        ],
+        [
+          1291,
+          507
+        ],
+        [
+          1308,
+          510
+        ],
+        [
+          1310,
+          538
+        ]
+      ]
+    }
+  ],
+  "ambient_actors": [
+    {
+      "id": "PawnAttendant",
+      "point": [
+        192.92,
+        140.158
+      ],
+      "texture": "res://assets/sprites/tingen_residents_v2.png",
+      "frames": [
+        [
+          96,
+          92,
+          48,
+          46
+        ]
+      ],
+      "scale": 0.49,
+      "footprint": [
+        9,
+        7
+      ],
+      "shadow": [
+        13,
+        6
+      ]
+    },
+    {
+      "id": "LowerStreetStray",
+      "point": [
+        383.405,
+        178
+      ],
+      "texture": "res://assets/sprites/tingen_animals_v2.png",
+      "frames": [
+        [
+          0,
+          64,
+          40,
+          32
+        ],
+        [
+          40,
+          64,
+          40,
+          32
+        ],
+        [
+          80,
+          64,
+          40,
+          32
+        ],
+        [
+          120,
+          64,
+          40,
+          32
+        ]
+      ],
+      "scale": 0.5,
+      "footprint": [
+        11,
+        5
+      ],
+      "shadow": [
+        17,
+        5
+      ],
+      "speed": 6,
+      "route": [
+        349,
+        399
+      ],
+      "bypass": true,
+      "turn_pause": 1.3,
+      "frame_time": 0.23,
+      "idle_frame": 0,
+      "art_direction": 1,
+      "walk_first_frame": 1
+    }
+  ],
+  "litter": [
+    [
+      57.091,
+      127.982,
+      "coal"
+    ],
+    [
+      77.655,
+      117.159,
+      "paper"
+    ],
+    [
+      396.122,
+      120.406,
+      "coal"
+    ],
+    [
+      404.78,
+      125.276,
+      "leaves"
+    ],
+    [
+      143.405,
+      146.652,
+      "coal"
+    ],
+    [
+      357.159,
+      155.31,
+      "paper"
+    ],
+    [
+      450.778,
+      140.428,
+      "leaves"
+    ],
+    [
+      106.877,
+      165.592,
+      "coal"
+    ]
+  ],
+  "wet_reflections": [
+    [
+      152.875,
+      133.935,
+      22.728,
+      12.176,
+      "b37b4c40"
+    ],
+    [
+      436.167,
+      132.852,
+      20.834,
+      14.882,
+      "b37b4c35"
+    ],
+    [
+      83.337,
+      175.333,
+      27.057,
+      8.388,
+      "8a9cb326"
+    ]
+  ]
+}

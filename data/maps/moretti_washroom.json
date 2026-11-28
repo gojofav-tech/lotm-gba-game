@@ -1,0 +1,146 @@
+{
+  "bounds": [
+    40,
+    0,
+    160,
+    160
+  ],
+  "spawn": [
+    120,
+    132
+  ],
+  "spawns": {
+    "FromCorridor": [
+      120,
+      132
+    ]
+  },
+  "examine_radius": 15,
+  "solids": [
+    [
+      40,
+      0,
+      160,
+      92
+    ],
+    [
+      40,
+      0,
+      4,
+      160
+    ],
+    [
+      196,
+      0,
+      4,
+      160
+    ],
+    [
+      40,
+      157,
+      160,
+      3
+    ],
+    [
+      75,
+      85,
+      12,
+      32
+    ],
+    [
+      58,
+      92,
+      17,
+      13
+    ],
+    [
+      158,
+      91,
+      20,
+      9
+    ]
+  ],
+  "objects": [
+    {
+      "id": "basin_mirror",
+      "point": [
+        166,
+        111
+      ],
+      "lines": [
+        "Crimson moonlight falls across the plain mirror and the small round porcelain basin. A brass tap sits above the exposed drainpipe."
+      ]
+    },
+    {
+      "id": "toilet",
+      "point": [
+        65,
+        120
+      ],
+      "lines": [
+        "A round seat hole is cut into the wooden box beneath its hinged lid. A long brass pipe connects it to the overhead iron tank.",
+        "A small gas lamp casts a dim yellow glow inside the stall."
+      ]
+    }
+  ],
+  "exits": [
+    {
+      "id": "corridor_exit",
+      "point": [
+        119,
+        150
+      ],
+      "rect": [
+        112,
+        149.5,
+        14,
+        1.7
+      ],
+      "exit_direction": 1,
+      "arrow_rotation": 90,
+      "enabled": true,
+      "target_scene": "res://scenes/maps/moretti_corridor.tscn",
+      "target_spawn": "FromWashroom"
+    }
+  ],
+  "foreground": [
+    {
+      "id": "StallDoor",
+      "base_y": 924,
+      "pixels": [
+        [
+          282,
+          514
+        ],
+        [
+          347,
+          451
+        ],
+        [
+          348,
+          388
+        ],
+        [
+          360,
+          366
+        ],
+        [
+          365,
+          366
+        ],
+        [
+          365,
+          870
+        ],
+        [
+          290,
+          928
+        ],
+        [
+          282,
+          925
+        ]
+      ]
+    }
+  ]
+}

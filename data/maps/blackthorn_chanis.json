@@ -1,0 +1,259 @@
+{
+  "bounds": [
+    0,
+    0,
+    175.68,
+    175.68
+  ],
+  "spawn": [
+    87.84,
+    159.21
+  ],
+  "spawns": {
+    "FromOffice": [
+      87.84,
+      159.21
+    ]
+  },
+  "examine_radius": 15,
+  "solids": [
+    [
+      0,
+      0,
+      175.68,
+      69.8145
+    ],
+    [
+      0,
+      0,
+      4.392,
+      175.68
+    ],
+    [
+      171.288,
+      0,
+      4.392,
+      175.68
+    ],
+    [
+      0,
+      170.19,
+      175.68,
+      5.49
+    ]
+  ],
+  "solid_polygons": [
+    [
+      [
+        0,
+        153.54523
+      ],
+      [
+        52.53564,
+        153.54523
+      ],
+      [
+        54.3574,
+        139.53567
+      ],
+      [
+        64.30437,
+        139.53567
+      ],
+      [
+        58.83999,
+        175.68
+      ],
+      [
+        0,
+        175.68
+      ]
+    ],
+    [
+      [
+        112.35651,
+        139.53567
+      ],
+      [
+        121.74349,
+        139.53567
+      ],
+      [
+        124.26524,
+        153.54523
+      ],
+      [
+        175.68,
+        153.54523
+      ],
+      [
+        175.68,
+        175.68
+      ],
+      [
+        116.98001,
+        175.68
+      ]
+    ]
+  ],
+  "exits": [
+    {
+      "id": "up_to_office",
+      "point": [
+        87.84,
+        164.7
+      ],
+      "rect": [
+        73.2,
+        163.785,
+        29.28,
+        6.405
+      ],
+      "exit_direction": 1,
+      "arrow_rotation": 90,
+      "enabled": true,
+      "target_scene": "res://scenes/maps/blackthorn_office.tscn",
+      "target_spawn": "FromChanis"
+    }
+  ],
+  "objects": [
+    {
+      "id": "chanis_gate",
+      "point": [
+        87.84,
+        78.69
+      ],
+      "lines": [
+        "Crimson seals run across the iron and timber of Chanis Gate. The double doors are barred from this side."
+      ]
+    },
+    {
+      "id": "west_sentry",
+      "point": [
+        47.58,
+        94.245
+      ],
+      "lines": [
+        "The Nighthawk at the west pillar stands in silence."
+      ]
+    },
+    {
+      "id": "east_sentry",
+      "point": [
+        128.1,
+        94.245
+      ],
+      "lines": [
+        "The Nighthawk at the east pillar watches the stairs."
+      ]
+    }
+  ],
+  "ambient_actors": [
+    {
+      "id": "WestNighthawk",
+      "point": [
+        47.58,
+        83.265
+      ],
+      "texture": "res://assets/sprites/blackthorn_cast.png",
+      "frames": [
+        [
+          0,
+          92,
+          48,
+          46
+        ]
+      ],
+      "scale": 0.5,
+      "footprint": [
+        8,
+        6
+      ],
+      "height_factor": 1.05
+    },
+    {
+      "id": "EastNighthawk",
+      "point": [
+        128.1,
+        83.265
+      ],
+      "texture": "res://assets/sprites/blackthorn_cast.png",
+      "frames": [
+        [
+          48,
+          92,
+          48,
+          46
+        ]
+      ],
+      "scale": 0.5,
+      "footprint": [
+        8,
+        6
+      ],
+      "height_factor": 1.05
+    }
+  ],
+  "foreground": [
+    {
+      "id": "LeftStairRail",
+      "base_y": 1249,
+      "pixels": [
+        [
+          376,
+          1018
+        ],
+        [
+          390,
+          994
+        ],
+        [
+          456,
+          994
+        ],
+        [
+          459,
+          1029
+        ],
+        [
+          420,
+          1249
+        ],
+        [
+          376,
+          1249
+        ]
+      ]
+    },
+    {
+      "id": "RightStairRail",
+      "base_y": 1249,
+      "pixels": [
+        [
+          793,
+          1023
+        ],
+        [
+          806,
+          994
+        ],
+        [
+          863,
+          995
+        ],
+        [
+          881,
+          1022
+        ],
+        [
+          881,
+          1249
+        ],
+        [
+          834,
+          1249
+        ]
+      ]
+    }
+  ]
+}

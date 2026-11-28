@@ -1,5 +1,6 @@
 extends StaticBody2D
 
+const IDLE_BREATH := preload("res://scripts/idle_breath.gd")
 @export var display_name := "Stranger"
 @export_file("*.json") var dialogue_file: String
 @export var tint := Color(0.85, 0.55, 0.55)
@@ -11,12 +12,17 @@ extends StaticBody2D
 
 var _player_near := false
 var _prompt: Label
+var _idle_time := 0.0
+var _rest_position: Vector2
+var _rest_scale: Vector2
 
 func _ready() -> void:
 	if _sprite.texture == null:
 		_sprite.texture = load("res://icon.svg")
 		_sprite.scale = Vector2(0.125, 0.125)
 	_sprite.modulate = tint
+	_rest_position = _sprite.position
+	_rest_scale = _sprite.scale
 	if _body_shape.shape == null:
 		var rect := RectangleShape2D.new()
 		rect.size = Vector2(12, 12)
@@ -45,7 +51,9 @@ func _on_body_exited(body: Node2D) -> void:
 	if body is CharacterBody2D:
 		_player_near = false
 
-func _process(_delta: float) -> void:
+func _process(delta: float) -> void:
+	_idle_time += delta
+	IDLE_BREATH.apply(_sprite, _rest_position, _rest_scale, _idle_time)
 	_prompt.visible = _player_near and not Dialogue.active
 	if not _player_near or Dialogue.active:
 		return
