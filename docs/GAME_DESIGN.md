@@ -1,3 +1,7 @@
+2026-11-29 — Tingen's human residents use Municipal Square as their proportion reference. Round hands, a large readable head and a short stride carry across boroughs. Clothing, tools and posture identify each role even against dark streets.
+
+2026-11-29 — V on keyboard or R2 on touch toggles the whole scene between the cleaned pixel art and the original art for this session. Human NPCs use the warm charcoal outline and grouped fabric shading of the Golden Indus reference.
+
 2026-11-28 — Tingen uses one playable street or interior at a time across five boroughs. Crossing a marked threshold or taking the public carriage fades to the destination. The city survey still shows Klein’s location. Add new areas when the story needs them.
 
 2026-11-21 — Blackthorn's people are 5% taller locally and its interiors are 8.5% smaller. The gray city survey uses condensed outlined lettering and original cream-and-slate landmark symbols. Select a borough or tap an icon to browse landmarks. Y also opens the atlas during exploration.
@@ -146,3 +150,6 @@ One small area, a controllable player with collision and camera, an NPC with dia
 - The communal washroom lies farther along the same corridor, near the far end and its single exterior window.
 - A wooden staircase along the corridor descends to the ground floor, where landlord Mr Franky lives (name as supplied by owner).
 - Next design scope: corridor and washroom approach. Exact lengths, door count, stair position and orientation are not yet specified. Both current exit triggers remain inactive until destinations are built.
+## Iron Cross Street layout study · 30 November 2026
+
+The proposed westbound walk starts at the Moretti doorstep, follows the terrace around a shallow bend, and passes Smyrin Bakery before the entrance to Circus Square. The projecting loaf sign should be visible from home. This layout is available as a separate F6 scene for review.

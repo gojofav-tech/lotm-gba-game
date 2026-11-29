@@ -13,6 +13,7 @@ var _settings_path := "user://art_preferences.cfg"
 var _compare_held := false
 
 func _ready() -> void:
+	set_process(false) # PixelReview handles V/R2 for the whole scene.
 	_original_texture = texture
 	_original_scale = scale
 	_pixel_material = material

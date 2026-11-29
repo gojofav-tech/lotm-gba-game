@@ -1,3 +1,5 @@
+2026-11-29 — PixelReview swaps texture data for the V/R2 comparison, including sprites that use an atlas. The backups in assets/art_originals mirror the game art folders. The pixel audit rebuilds cleaned textures from backup and reports their grid sizes in docs/pixel_review/audit.csv. It reads the four redrawn resident sheets directly as native-grid artwork. They share 96 palette entries and use foot-aligned 48 × 46 cells.
+
 2026-11-28 — Street transfers use the enabled exits and travel interactions in each map’s JSON. SceneChanger fades out, loads the target scene, places Klein at the named spawn and fades back in. It waits for movement input to return to neutral before accepting another crossing. The continuous outdoor setting defaults to false and neighboring street preloading is disabled.
 
 2026-11-21 — Blackthorn's room art and coordinates share an 8.5% reduction. Only local sprite heights increase, so character collision body size remains consistent. The map's existing landmark dataset now selects a frame from the illustrated icon sheet. Y opens the atlas unless a usable wardrobe is the current interaction.
@@ -131,3 +133,6 @@ Godot 4.7.2 stable, GDScript, 2D top-down. Android first (landscape), developed 
 - LOTM-specific content lives in `data/` and `assets/`, systems in `scripts/`.
 - Commit after each working step with a clear message.
 - Do not scale collision bodies to resize them; resize shapes. Move files inside Godot's FileSystem panel. Add children by right-clicking the parent.
+## Optional street layout studies
+
+`scenes/maps/studies/iron_cross_street_graybox.tscn` uses the shared room script, Klein scene and worker movement. The study has its own texture under `assets/maps/studies/` and its own collision, foreground and exit data under `data/maps/studies/`. Its two exits lead to existing destinations. The normal city routes still point to the original street. Open the study and press F6 to run it directly.

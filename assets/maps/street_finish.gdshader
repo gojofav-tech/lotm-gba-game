@@ -1,4 +1,5 @@
 shader_type canvas_item;
+global uniform bool original_art;
 
 float rim(vec2 p, vec2 center, vec2 width) {
 	return 1.0 - smoothstep(0.18, 1.0, length((p - center) / width));
@@ -6,7 +7,7 @@ float rim(vec2 p, vec2 center, vec2 width) {
 
 void fragment() {
 	vec2 steps = vec2(960.0, 480.0);
-	vec2 uv = (floor(UV * steps) + 0.5) / steps;
+	vec2 uv = original_art ? (floor(UV * steps) + 0.5) / steps : UV;
 	vec4 ink = texture(TEXTURE, uv);
 	float gray = dot(ink.rgb, vec3(0.24, 0.68, 0.08));
 	ink.rgb = mix(ink.rgb, vec3(gray), 0.14);

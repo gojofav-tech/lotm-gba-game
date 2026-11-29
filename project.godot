@@ -12,7 +12,7 @@ config_version=5
 
 config/name="Mystery Hour"
 config/version="0.2"
-run/main_scene="uid://rm5e3jesdghj"
+run/main_scene="uid://73etlrskg35c"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="uid://mcaigrwldjnl"
 
@@ -24,10 +24,7 @@ TouchControls="*res://scenes/ui/touch_controls.tscn"
 Dialogue="*uid://dhy0eil3rp2jw"
 Music="*res://scenes/ui/music.tscn"
 TingenMap="*res://scenes/ui/tingen_city_map.tscn"
-
-[tingen]
-
-continuous_outdoors=false
+PixelReview="*res://scripts/pixel_review.gd"
 
 [display]
 
@@ -139,3 +136,14 @@ textures/vram_compression/import_etc2_astc=true
 environment/defaults/default_clear_color=Color(0.011702105, 0.011702111, 0.011702101, 1)
 2d/snap/snap_2d_transforms_to_pixel=true
 2d/snap/snap_2d_vertices_to_pixel=true
+
+[shader_globals]
+
+original_art={
+"type": "bool",
+"value": false
+}
+
+[tingen]
+
+continuous_outdoors=false

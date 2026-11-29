@@ -1,3 +1,7 @@
+Review the redrawn Iron Cross worker, market woman's walking cycle and Daffodil resident on an Android screen at normal zoom. Compare against Municipal Square.
+
+2026-11-29 — Review the pixel-art comparison on Android with R2, particularly the moonlight in Klein’s room, the Daffodil walker and the Blackthorn cast.
+
 2026-11-28 — On Android, verify the faded street transfers with the touch joystick, including a held exit and a deliberate return trip. Add future areas when the owner identifies their story beat.
 
 2026-11-21 — The revised Tingen cast and formal Klein are ready for Android visual review. Use the approved Golden Indus sprite style for new characters during the remaining map pass.
@@ -120,3 +124,4 @@ Earlier entries below record previous iterations.
 - [ ] Street scene and front-door transition remain deferred.
 
 - [ ] Review restored room edge darkness and straight ground-floor stairs/mild pixelation on Android.
+- [ ] Review the Iron Cross graybox at gameplay zoom. From the doorstep, try finding the bakery by its loaf sign and following the same pavement into Circus Square. Decide on the bend and pavement width before painting the block.

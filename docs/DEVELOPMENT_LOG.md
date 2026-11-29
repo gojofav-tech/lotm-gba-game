@@ -1,3 +1,7 @@
+2026-11-29 — Replaced the filtered local NPC artwork with four redrawn game sheets for Tingen residents, Daffodil Street, Blackthorn and the dockside alley. Each uses the existing foot anchors. The visual review sheet includes the previous factory worker beside the new one and the Golden Indus style reference.
+
+2026-11-29 — Added a reversible pixel-grid and palette pass for backgrounds, sprite sheets and tiles. Restyled the local human cast and gave the Daffodil walker a separate sheet. Comparison sheets are in docs/pixel_review.
+
 2026-11-28 — Restored single-street travel and disabled outdoor preloading. Windows Godot passed the standalone scene and resource-release check plus nine route tests using the project’s default settings.
 
 2026-11-28 — Connected the 16 approved outdoor story locations and enabled proximity-based loading. Windows Godot passed 76 scripted walking segments with a peak of six mounted streets. The Iron Cross return test verified that its old scene and artwork were released and its tea vendor returned to the saved position. A second check found routes from the Moretti entrance to the inspection range of every atlas pin. Android frame time and memory still need a device measurement.
@@ -222,3 +226,6 @@ A diary of what we did, what broke, and what we learned. Newest entries at the b
 ## 2026-11-18 — player scale refinement and adjoining-area brief
 
 Reduced the room-instance-only player sprite enlargement from 12.5% to 8% (scale 1.08, offset -6.48). Shared player size remains unchanged. Recorded owner notes for Melissa’s deferred room and the left-side communal corridor, tenant doors, washroom/window and staircase to Mr Franky’s floor. No adjoining scene created or exit enabled.
+## 30 November 2026 · Playable Iron Cross Street graybox
+
+Added the optional street study under `scenes/maps/studies/`. The desktop route check walked Klein to the bakery, entered Circus Square, and returned to the original street. It also checked the Moretti front door, the return through the apartment, and collision with the terrace and a curb lamp.

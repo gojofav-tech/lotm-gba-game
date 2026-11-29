@@ -1,0 +1,32 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/inspectable_room.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/maps/studies/iron_cross_street_graybox.png" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/player/klein_sleep.tscn" id="3"]
+
+[node name="IronCrossStreetGraybox" type="Node2D"]
+script = ExtResource("1")
+layout_file = "res://data/maps/studies/iron_cross_street_graybox.json"
+
+[node name="RoomArt" type="Sprite2D" parent="."]
+texture_filter = 1
+texture = ExtResource("2")
+centered = false
+scale = Vector2(0.5, 0.5)
+
+[node name="Player" parent="." instance=ExtResource("3")]
+collision_layer = 5
+collision_mask = 3
+position = Vector2(257, 110)
+
+[node name="Sprite2D" parent="Player" index="0"]
+scale = Vector2(0.49, 0.47775)
+position = Vector2(0, -5.733)
+
+[node name="Camera2D" parent="Player" index="2"]
+enabled = false
+
+[node name="RoomCamera" type="Camera2D" parent="."]
+position = Vector2(238, 106)
+
+[editable path="Player"]
