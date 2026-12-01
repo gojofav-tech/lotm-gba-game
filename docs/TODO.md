@@ -125,3 +125,4 @@ Earlier entries below record previous iterations.
 
 - [ ] Review restored room edge darkness and straight ground-floor stairs/mild pixelation on Android.
 - [ ] Review the Iron Cross graybox at gameplay zoom. From the doorstep, try finding the bakery by its loaf sign and following the same pavement into Circus Square. Decide on the bend and pavement width before painting the block.
+- [ ] On Android, press Y near Smyrin Bakery, tap the landmark icons and switch between Original and City atlas. Check the teal marker against the engraved roads and the borough names at phone size.

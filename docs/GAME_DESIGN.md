@@ -153,3 +153,6 @@ One small area, a controllable player with collision and camera, an NPC with dia
 ## Iron Cross Street layout study · 30 November 2026
 
 The proposed westbound walk starts at the Moretti doorstep, follows the terrace around a shallow bend, and passes Smyrin Bakery before the entrance to Circus Square. The projecting loaf sign should be visible from home. This layout is available as a separate F6 scene for review.
+## Tingen city atlas · 30 November 2026
+
+Y unfolds an engraved overhead street plan. Brick terraces curl around the western circus, the cathedral has a cross-shaped roof, the eastern campus has enclosed courts, and wharves line the southern bank. Teal water and pale streets separate the districts. Tap a landmark to see its name in the footer. The turquoise diamond marks Klein. Original switches to the previous survey.

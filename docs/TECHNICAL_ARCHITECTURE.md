@@ -136,3 +136,6 @@ Godot 4.7.2 stable, GDScript, 2D top-down. Android first (landscape), developed 
 ## Optional street layout studies
 
 `scenes/maps/studies/iron_cross_street_graybox.tscn` uses the shared room script, Klein scene and worker movement. The study has its own texture under `assets/maps/studies/` and its own collision, foreground and exit data under `data/maps/studies/`. Its two exits lead to existing destinations. The normal city routes still point to the original street. Open the study and press F6 to run it directly.
+## Atlas editions
+
+The city map uses `assets/maps/tingen_night_atlas.png` for the engraved colour plate and `tingen_city_map_survey.png` for the original survey with its landmark index. Each opening samples Klein’s outdoor position or the parent building for an interior. In `data/maps/tingen_city_map.json`, `engraving_point` pairs a surveyed landmark with its measured location on the illustration, expressed as fractions of the image width and height. The atlas triangulates those points once and interpolates both icons and player positions within each triangle. The original directly uses survey coordinates. `atlas_label` positions a borough or river name, and `atlas_icon` enables a citywide landmark icon. The edition choice lasts for the game session.

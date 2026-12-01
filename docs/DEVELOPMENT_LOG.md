@@ -229,3 +229,8 @@ Reduced the room-instance-only player sprite enlargement from 12.5% to 8% (scale
 ## 30 November 2026 · Playable Iron Cross Street graybox
 
 Added the optional street study under `scenes/maps/studies/`. The desktop route check walked Klein to the bakery, entered Circus Square, and returned to the original street. It also checked the Moretti front door, the return through the apartment, and collision with the terrace and a curb lamp.
+## 30 November 2026 · Y atlas
+
+Added the coloured five-borough atlas with a switch back to the original survey. Verified Y, the marker on all 16 outdoor maps, the Moretti apartment anchor, eastward movement and the Smyrin Bakery location on Windows. The Blackthorn, dockside and wardrobe checks passed.
+
+Replaced the polygon draft with an original overhead street engraving inspired by the Tingen survey shared by Windvally. Registered the illustration to scene landmarks so the circus, cathedral, fountain, library and piers line up with their symbols. Street geometry and entrances belong to the playable scenes.

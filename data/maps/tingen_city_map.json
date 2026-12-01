@@ -2,6 +2,7 @@
 	"rivers": [
 		{
 			"name": "Tussock River",
+			"atlas_label": [0.355, 0.742],
 			"point": [
 				0.265,
 				0.755
@@ -9,6 +10,7 @@
 		},
 		{
 			"name": "Khoy River",
+			"atlas_label": [0.887, 0.173],
 			"point": [
 				0.862,
 				0.257
@@ -18,6 +20,7 @@
 	"districts": [
 		{
 			"name": "West Borough",
+			"atlas_label": [0.25, 0.297],
 			"point": [
 				0.202,
 				0.263
@@ -39,6 +42,8 @@
 				},
 				{
 					"name": "Moretti apartment",
+					"engraving_point": [0.30000, 0.36937],
+					"atlas_icon": true,
 					"scenes": [
 						"klein_home",
 						"moretti_corridor",
@@ -56,6 +61,8 @@
 				},
 				{
 					"name": "Smyrin Bakery",
+					"engraving_point": [0.43085, 0.38063],
+					"atlas_icon": true,
 					"scenes": [
 						"iron_cross_street"
 					],
@@ -71,6 +78,8 @@
 				},
 				{
 					"name": "Circus Square",
+					"engraving_point": [0.14894, 0.45270],
+					"atlas_icon": true,
 					"scenes": [
 						"circus_square"
 					],
@@ -85,6 +94,7 @@
 				},
 				{
 					"name": "No. 2 Daffodil Street",
+					"atlas_icon": true,
 					"scenes": [
 						"daffodil_street"
 					],
@@ -113,6 +123,8 @@
 				},
 				{
 					"name": "West District Poorhouse",
+					"engraving_point": [0.18085, 0.58333],
+					"atlas_icon": true,
 					"scenes": [
 						"west_district_poorhouse"
 					],
@@ -129,6 +141,7 @@
 		},
 		{
 			"name": "North Borough",
+			"atlas_label": [0.59, 0.081],
 			"point": [
 				0.461,
 				0.061
@@ -136,6 +149,8 @@
 			"landmarks": [
 				{
 					"name": "Saint Selena Cathedral",
+					"engraving_point": [0.66170, 0.24099],
+					"atlas_icon": true,
 					"scenes": [
 						"red_moonlight_street"
 					],
@@ -164,6 +179,8 @@
 				},
 				{
 					"name": "Blackthorn Security Company",
+					"engraving_point": [0.47872, 0.23198],
+					"atlas_icon": true,
 					"scenes": [
 						"zouteland_street",
 						"blackthorn_office",
@@ -212,6 +229,8 @@
 				},
 				{
 					"name": "Tingen Divination Club",
+					"engraving_point": [0.75638, 0.20721],
+					"atlas_icon": true,
 					"scenes": [
 						"howes_street"
 					],
@@ -258,6 +277,7 @@
 		},
 		{
 			"name": "Golden Indus",
+			"atlas_label": [0.59, 0.39],
 			"point": [
 				0.58,
 				0.549
@@ -265,6 +285,8 @@
 			"landmarks": [
 				{
 					"name": "Municipal Square",
+					"engraving_point": [0.61702, 0.45946],
+					"atlas_icon": true,
 					"scenes": [
 						"municipal_square"
 					],
@@ -279,6 +301,8 @@
 				},
 				{
 					"name": "Deweyville Library",
+					"engraving_point": [0.51915, 0.52928],
+					"atlas_icon": true,
 					"scenes": [
 						"golden_indus_commercial_street"
 					],
@@ -293,6 +317,8 @@
 				},
 				{
 					"name": "Harrods Department Store",
+					"engraving_point": [0.66809, 0.54730],
+					"atlas_icon": true,
 					"scenes": [
 						"golden_indus_commercial_street"
 					],
@@ -340,6 +366,7 @@
 		},
 		{
 			"name": "East Borough",
+			"atlas_label": [0.898, 0.635],
 			"point": [
 				0.85,
 				0.67
@@ -347,6 +374,8 @@
 			"landmarks": [
 				{
 					"name": "East Riverfront and bridge",
+					"engraving_point": [0.84574, 0.44144],
+					"atlas_icon": true,
 					"scenes": [
 						"east_riverfront"
 					],
@@ -361,6 +390,8 @@
 				},
 				{
 					"name": "Khoy University",
+					"engraving_point": [0.90957, 0.37387],
+					"atlas_icon": true,
 					"scenes": [
 						"khoy_university"
 					],
@@ -404,6 +435,8 @@
 				},
 				{
 					"name": "Lawson Darkwade’s Herb Store",
+					"engraving_point": [0.92128, 0.52703],
+					"atlas_icon": true,
 					"scenes": [
 						"vlad_street"
 					],
@@ -421,6 +454,7 @@
 		},
 		{
 			"name": "South Borough",
+			"atlas_label": [0.53, 0.68],
 			"point": [
 				0.553,
 				0.932
@@ -428,6 +462,8 @@
 			"landmarks": [
 				{
 					"name": "Tussock River Docks",
+					"engraving_point": [0.60851, 0.78829],
+					"atlas_icon": true,
 					"scenes": [
 						"tussock_docks"
 					],
@@ -471,6 +507,8 @@
 				},
 				{
 					"name": "Evil Dragon Bar",
+					"engraving_point": [0.46277, 0.71171],
+					"atlas_icon": true,
 					"scenes": [
 						"dockside_underworld"
 					],
@@ -486,6 +524,7 @@
 				},
 				{
 					"name": "Bravehearts Bar",
+					"atlas_icon": true,
 					"scenes": [
 						"dockside_underworld"
 					],

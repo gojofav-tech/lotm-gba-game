@@ -102,7 +102,10 @@ func _check_survey() -> void:
 	await process_frame
 	Input.action_release("city_map")
 	assert(atlas.visible and paused, "The city survey opens underground")
-	assert(atlas._art.texture.resource_path.ends_with("tingen_city_map_survey.png"))
+	assert(atlas._art.texture == atlas.NIGHT_ATLAS and not atlas._scroll.visible)
+	atlas._edition.pressed.emit()
+	assert(atlas._art.texture == atlas.ART and atlas._scroll.visible)
+	atlas._edition.pressed.emit()
 	assert(atlas._district_title.text == "North Borough" and atlas._location.text == "Near Blackthorn Security Company")
 	await _capture("tingen_city_map")
 	atlas._close.pressed.emit()
